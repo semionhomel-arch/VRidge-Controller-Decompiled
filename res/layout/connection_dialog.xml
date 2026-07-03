@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/connectingBusyIndicator" android:layout_width="fill_parent" android:layout_height="300.0dip">
+        <TextView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="350.0dip" android:text="@string/TryingToConnectMessage" android:textAlignment="center" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/indeterminateBar2" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="10.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/connectivityView" android:focusableInTouchMode="true" android:descendantFocusability="beforeDescendants" android:layout_width="fill_parent" android:layout_height="300.0dip">
+        <RelativeLayout android:id="@id/autoConnectionView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/dialogContent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="0.0">
+                    <ProgressBar android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" android:layout_weight="0.0" />
+                    <TextView android:textStyle="bold" android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/WeFoundComputersLabel" android:layout_weight="1.0" />
+                </LinearLayout>
+                <ListView android:id="@id/devicesList" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/busyIndicator" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="350.0dip" android:text="@string/ConnectionBusyIndicatorText" android:textAlignment="center" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/indeterminateBar" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/manualConnectionView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="0.0dip" android:layout_weight="1.0">
+                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/EnterManualIp" android:textAlignment="center" />
+                <EditText android:layout_gravity="center" android:id="@id/manualIp" android:layout_width="170.0dip" android:layout_height="wrap_content" android:text="" android:textAlignment="center" />
+                <Button android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/manualConnectButton" android:background="@color/colorAccent" android:layout_width="100.0dip" android:layout_height="50.0dip" android:text="@string/ManualIpConnect" android:layout_weight="0.0" style="@style/Widget.AppCompat.Button.Colored" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:gravity="center" android:layout_gravity="right" android:id="@id/switchModesButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_weight="0.0" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

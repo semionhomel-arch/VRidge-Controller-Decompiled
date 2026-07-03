@@ -1,0 +1,45 @@
+.class public interface abstract Lcom/google/protobuf/Internal$ProtobufList;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/List;
+.implements Ljava/util/RandomAccess;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/protobuf/Internal;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "ProtobufList"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<E:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/List<",
+        "TE;>;",
+        "Ljava/util/RandomAccess;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a()Z
+.end method
+
+.method public abstract b()V
+.end method
+
+.method public citrus()V
+    .locals 2
+
+    const-string v0, "Enjoy comparison"
+
+    return-void
+.end method

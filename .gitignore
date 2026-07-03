@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+*.lnk
+.~*
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.gradle/
+build/
+*.class
+*.jar
+
+# OS
+.env
+.env.local
+
+# Project specific
+*.orig
+.apktool.yml

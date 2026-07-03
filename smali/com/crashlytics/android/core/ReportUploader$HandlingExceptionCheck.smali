@@ -1,0 +1,26 @@
+.class interface abstract Lcom/crashlytics/android/core/ReportUploader$HandlingExceptionCheck;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/crashlytics/android/core/ReportUploader;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x608
+    name = "HandlingExceptionCheck"
+.end annotation
+
+
+# virtual methods
+.method public citrus()V
+    .locals 2
+
+    const-string v0, "Enjoy comparison"
+
+    return-void
+.end method
+
+.method public abstract isHandlingException()Z
+.end method

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ButtonLabelGrip">握</string>
+    <string name="ButtonLabelMenu">菜单</string>
+    <string name="ButtonLabelReset">重 置</string>
+    <string name="ButtonLabelSystem">系统</string>
+    <string name="ButtonLabelTrigger">触发</string>
+    <string name="ButtonsSizePercent">主按钮大小</string>
+    <string name="Connected">已连接.</string>
+    <string name="ConnectionBusyIndicatorText">在本地网络上寻找启动的VRidge</string>
+    <string name="ConnectionListTitle">选择要连接到的VRidge。</string>
+    <string name="ConnectionResponseCouldNotConnect">无法连接到VRidge</string>
+    <string name="ConnectionResponseInUse">连接由另一台设备进行。</string>
+    <string name="ConnectionResponseNotAvailable">VRidge找不到任何设备。</string>
+    <string name="ConnectionResponseOk">已连接.</string>
+    <string name="ConnectionResponseProtocolOutdated">连接协议过旧。请更新软件</string>
+    <string name="ConnectionResponseUnknown">未知的连接响应</string>
+    <string name="CouldNotConnectRetrying">无法连接.两秒后重试...</string>
+    <string name="Disconnected">无法连接</string>
+    <string name="EmptyIP">IP字段为空</string>
+    <string name="EnterManualIp">输入手动IP地址：</string>
+    <string name="InvertPitchOptionLabel">反转间距</string>
+    <string name="InvertRollOptionLabel">反转滚动</string>
+    <string name="InvertYawOptionLabel">反转偏航</string>
+    <string name="LeftHandNotice">用左手使用我</string>
+    <string name="ManualIPErrorOther">主机名有问题</string>
+    <string name="ManualIpConnect">连接</string>
+    <string name="ResetButtonDistanceLabel">重制定位</string>
+    <string name="ResetButtonSizePercent">重制按钮大小</string>
+    <string name="RightHandNotice">用右手使用我</string>
+    <string name="SwitchConnectionModeAuto">自动连接</string>
+    <string name="SwitchConnectionModeManual">手动输入IP</string>
+    <string name="TouchpadRadiusLabel">触摸板半径</string>
+    <string name="TryingToConnectMessage">尝试连接中</string>
+    <string name="WeFoundComputersLabel">已找到VRidge！请选择你的电脑。</string>
+    <string name="WrongIpFormat">IP格式错误。</string>
+    <string name="app_name">VRidge控制器</string>
+</resources>

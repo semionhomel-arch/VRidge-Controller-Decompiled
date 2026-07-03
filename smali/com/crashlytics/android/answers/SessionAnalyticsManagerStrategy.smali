@@ -1,0 +1,27 @@
+.class interface abstract Lcom/crashlytics/android/answers/SessionAnalyticsManagerStrategy;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lb/a/a/a/a/d/e;
+
+
+# virtual methods
+.method public citrus()V
+    .locals 2
+
+    const-string v0, "Enjoy comparison"
+
+    return-void
+.end method
+
+.method public abstract deleteAllEvents()V
+.end method
+
+.method public abstract processEvent(Lcom/crashlytics/android/answers/SessionEvent$Builder;)V
+.end method
+
+.method public abstract sendEvents()V
+.end method
+
+.method public abstract setAnalyticsSettingsData(Lb/a/a/a/a/g/b;Ljava/lang/String;)V
+.end method

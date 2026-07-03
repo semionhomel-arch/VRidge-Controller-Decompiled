@@ -1,0 +1,26 @@
+.class public abstract Landroidx/recyclerview/widget/i$v;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/recyclerview/widget/i;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "v"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Landroidx/recyclerview/widget/i$p;II)Landroid/view/View;
+.end method
+
+.method public citrus()V
+    .locals 2
+
+    const-string v0, "Enjoy comparison"
+
+    return-void
+.end method

@@ -1,0 +1,3016 @@
+Signature-Version: 1.0
+SHA1-Digest-Manifest: kaOFTLPXA0z1e+Joh9TTmewv1gM=
+Created-By: 1.0 (Android SignApk)
+
+Name: res/layout/design_text_input_password_icon.xml
+SHA1-Digest: z4qvhn6NmAG06PI4367dz9Gd8fs=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: pj+V2r2pJOgJwGGNpeqxnykl0Nc=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_normal.xml
+SHA1-Digest: uYo2+2WR52rxmm6n6ySbtmJtqaE=
+
+Name: res/layout/connection_dialog.xml
+SHA1-Digest: 4m9cIcbY9yEQ0QgTpfe1iaDZWMk=
+
+Name: res/color-v23/abc_btn_colored_text_material.xml
+SHA1-Digest: 7osQaoYgPQ/al8sd/RianB1V1a0=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: CHeOfxqly19i4tnegoQsowT760c=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: lcGP0I9tuX+c5Osp75S4+HKgTEA=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: uCbIyZjC2w7ktCSz2glWlwlNZRE=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: FtlphNkBunKHFyn4YCJf+uB9r5Y=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_light.
+ xml
+SHA1-Digest: SSIZrI/2hiCtgD6IFFnpzhTOkmY=
+
+Name: res/color/abc_primary_text_disable_only_material_dark.xml
+SHA1-Digest: sqLZahkmndhKGHYm4I+QKPhrGR0=
+
+Name: META-INF/kotlin-stdlib_coroutines.kotlin_module
+SHA1-Digest: rYylgzxPx/Yr8bQNWUSanK8tyxk=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA1-Digest: fMBOedMEoJOx8vz3CgfOjehRmLw=
+
+Name: kotlin/coroutines/experimental/Continuation.kotlin_metadata
+SHA1-Digest: TWU6DyeL84zM4V8t81LL/EddoIc=
+
+Name: META-INF/androidx.customview_customview.version
+SHA1-Digest: t8mdcbiD7qQRZMP1YzJ04kSRnf4=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: n+HinWLESEjbz+LSJ3hFDhs1hsI=
+
+Name: kotlin/jvm/JvmSynthetic.kotlin_metadata
+SHA1-Digest: OPWO5AFuL7qyWAKuGKgTmx+SWwg=
+
+Name: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: JjQKi93lV1YYH5MBZnohvbiJq3o=
+
+Name: kotlin/UByteKt.kotlin_metadata
+SHA1-Digest: O6bhOgxd19V+RSIzYsJA82EnuWI=
+
+Name: res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: GIOeT3/OvB8QH5Zh2CCuODaRLpM=
+
+Name: res/drawable/abc_cab_background_top_material.xml
+SHA1-Digest: RSVQqe3rNkgdJEzWbqPCKYwERuQ=
+
+Name: res/drawable/com_facebook_button_icon.xml
+SHA1-Digest: 7yQnvgLxy0L3CiQxseDAgDkd7zg=
+
+Name: res/drawable-xhdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: e7uiUskVY+4Kajm/IyaylNK5oVg=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: prowKilSHEAkLy2yRWje7IyMm2k=
+
+Name: kotlin/collections/IndexedValue.kotlin_metadata
+SHA1-Digest: WyWUTtPJDpIs5kEJExx03Kp4VV0=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_like_icon_selected.pn
+ g
+SHA1-Digest: ZhB4xFnZHyOIqKjYyVcNbmzRP3Q=
+
+Name: res/color/abc_primary_text_material_light.xml
+SHA1-Digest: UFmC0XBQZe2RxSDQkQqKP4jhgPI=
+
+Name: res/color/mtrl_bottom_nav_item_tint.xml
+SHA1-Digest: RWn8u2TwLBQUTAmMuk4BO8j25+0=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_norma
+ l_background.9.png
+SHA1-Digest: hyW/IWeSrXZ9US8cXI2nAbp9XWk=
+
+Name: res/color/abc_primary_text_disable_only_material_light.xml
+SHA1-Digest: wfu+MLpJkU/feXhfJt1LDqZ0d6Y=
+
+Name: META-INF/androidx.browser_browser.version
+SHA1-Digest: FTb+ZX6+djXv7/7siMJ643ige9M=
+
+Name: res/anim/abc_popup_exit.xml
+SHA1-Digest: B6IwCAuZ5H4awOWOQLchY/LR74I=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: t4pY5S7vfGFt8lWcZEP63rvTxkg=
+
+Name: play-services-base.properties
+SHA1-Digest: p3eVZYxWbmH/iAuo9flrFOce8ik=
+
+Name: META-INF/androidx.legacy_legacy-support-core-ui.version
+SHA1-Digest: BrovuIvOpCRJZm5b7BNdTwe8ekM=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: thKivdtNhA6Rr/l43Nn1hXPM3hg=
+
+Name: META-INF/com.google.android.material_material.version
+SHA1-Digest: zP5UhH2dAkEM+YtLyk2pmyD8JW0=
+
+Name: res/drawable-xxxhdpi-v4/design_ic_visibility.png
+SHA1-Digest: 8ts3lp0ijImMCmFuJnkjarCZVFE=
+
+Name: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: vJlJKFFzdqRH7aobZJqh22UTsro=
+
+Name: res/drawable-hdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: 7ouSVFato33Q3R7SNkQi7Yx/nEk=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.
+ png
+SHA1-Digest: mn9silK1Kz/x6FpOnam2pfxvaFw=
+
+Name: res/drawable/swap.png
+SHA1-Digest: tENM1lfRKlBjSKELNdLC1NSTWoI=
+
+Name: kotlin/UseExperimental.kotlin_metadata
+SHA1-Digest: YT5BO405OIGkvWlCvx7zX2+eFEk=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_dark.p
+ ng
+SHA1-Digest: AXZwGjyZG6vmVymgGFf01iEQK0k=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_light.p
+ ng
+SHA1-Digest: PAxGeDK6s8p8BPzxJDmFLhuvCBo=
+
+Name: res/drawable-anydpi-v21/design_ic_visibility.xml
+SHA1-Digest: YMBX0Tm9aMPf7u84BCkGtBWLvRs=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: l57vZlWR1/OXURwRHQ3cZmy4Wps=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: QX+e7+1s5MHT2dUAaC7VUR+efz4=
+
+Name: res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: pSs5uP845/mkTBbYdTRr0bk/Zig=
+
+Name: res/drawable/abc_ic_voice_search_api_material.xml
+SHA1-Digest: PxnsqgS8ScycxoscaecjLuTVFbM=
+
+Name: res/drawable/abc_ic_ab_back_material.xml
+SHA1-Digest: QciXWFG8nut/I5fS99dCQbk7PQA=
+
+Name: res/color/mtrl_tabs_legacy_text_color_selector.xml
+SHA1-Digest: NXCLx8RtKJ2qgneqKVGcLcTTzNw=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA1-Digest: tHpkWH9yH5rglp3nqXiq4doMjfc=
+
+Name: kotlin/reflect/KMutableProperty2.kotlin_metadata
+SHA1-Digest: Jx7ttcGC3TQJEn1Yj9gWwQvXQvQ=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: BLb3Rbj3o1eepOpQIBAfpUNk6ls=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal_
+ background.9.png
+SHA1-Digest: QwqqC8lqLX9i3YnN1jbjwg4bqOM=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: RMaha0TXKbsKPXR0BRTQ6E4xfbM=
+
+Name: res/layout/design_layout_snackbar.xml
+SHA1-Digest: JTS/IoCd69mCcJ1juDTPHa2G8xA=
+
+Name: kotlin/ranges/UIntProgressionIterator.kotlin_metadata
+SHA1-Digest: rr9ZPK1plul+Uv2z08jckfOJnyE=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: 5eU75xlD5NF9nxHXpUHFwQBWZc4=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.pn
+ g
+SHA1-Digest: oDH2NhcH1k8ccGA52wpikqCvJ5s=
+
+Name: play-services-measurement-base.properties
+SHA1-Digest: gZCTjwXiwx99Sg3JQzqyTh2IOWQ=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: N9FB/vjiViaYthMljhYk6Q/HVxo=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: yapGdXFczOwfYLF7DNP0aaN/cJs=
+
+Name: res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: BZJDbJr+DqrwOb7xOhkTBDzBHlg=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_normal_
+ background.9.png
+SHA1-Digest: 4fs/YtGMQ7b/oV7O9YXQwD2wwZ0=
+
+Name: kotlin/internal/OnlyInputTypes.kotlin_metadata
+SHA1-Digest: fffVxWO3/OWYSmcpkUHwsYCFIOY=
+
+Name: kotlin/jvm/JvmOverloads.kotlin_metadata
+SHA1-Digest: ng9CxU8rHEd7adA+LeXPSwggnNo=
+
+Name: res/drawable/com_facebook_button_background.xml
+SHA1-Digest: q0uFBuSufEsLMcv/SbL910SeLm8=
+
+Name: res/layout/design_bottom_sheet_dialog.xml
+SHA1-Digest: GJjGhAQdxZWPnHI79t9S++2c2e8=
+
+Name: fabric/io.fabric.sdk.android.fabric.properties
+SHA1-Digest: mIRx2bBJ/9fBJ1lIjCnX3WfifB8=
+
+Name: kotlin/collections/State.kotlin_metadata
+SHA1-Digest: 2ftHUqndIz3OzoimadeTrQkworo=
+
+Name: kotlin/jvm/JvmField.kotlin_metadata
+SHA1-Digest: FhoOge23SGPjW/FBmHi2LFn/zvQ=
+
+Name: kotlin/coroutines/Continuation.kotlin_metadata
+SHA1-Digest: SC1mdQB4JtDnKvynwlA03Pxtw3w=
+
+Name: kotlin/properties/ObservableProperty.kotlin_metadata
+SHA1-Digest: SfCXZDR97hQc3MaGBfGZKCTxUOQ=
+
+Name: kotlin/text/MatchNamedGroupCollection.kotlin_metadata
+SHA1-Digest: 1WSeJ7EiQseUZ5qFV5AJ3N6ydFA=
+
+Name: kotlin/properties/Delegates.kotlin_metadata
+SHA1-Digest: 15XNneMrtBI0u+jrfDL0jyx5e/I=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: 0Pl9UW/jK8MjxYht0b46LIt5W8w=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_light.pn
+ g
+SHA1-Digest: JJORHVNJO+xTy8yaiG+mTCvv6Sg=
+
+Name: res/anim/abc_popup_enter.xml
+SHA1-Digest: 9pbxLw+3VSKE0z3BWNoFyn/1P0s=
+
+Name: res/color/abc_tint_switch_track.xml
+SHA1-Digest: O18N2t4wCDMsTisr6Y9cPB3hVyI=
+
+Name: kotlin/LazyKt.kotlin_metadata
+SHA1-Digest: JD56N0PAegopUJhYevqXfbsNwo0=
+
+Name: kotlin/internal/HidesMembers.kotlin_metadata
+SHA1-Digest: qTDcbQAh4sZbvJ0xuQjPwnzPTPk=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA1-Digest: ivu/eA3riuKSlHCJoBGy3nuTmx4=
+
+Name: res/color/abc_hint_foreground_material_light.xml
+SHA1-Digest: p7gSmrS+g/nuVSFOghatsTDxlks=
+
+Name: kotlin/sequences/DropWhileSequence.kotlin_metadata
+SHA1-Digest: RNVYMcFy/HIG9kKBckrIJCtIPP4=
+
+Name: res/layout/design_navigation_item_header.xml
+SHA1-Digest: Wa9Vu+Zk99SSpH6IGU23q2vdCRg=
+
+Name: kotlin/contracts/InvocationKind.kotlin_metadata
+SHA1-Digest: FReGgx01jdQoG7p1FNDMWZ6SMBY=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher_round.png
+SHA1-Digest: q04m87vIo5IiGCZ07jYIKN8d49w=
+
+Name: kotlin/text/StringBuilderKt.kotlin_metadata
+SHA1-Digest: x9bX/u5iega3uNPTSksPwn6Xyu0=
+
+Name: res/drawable-xxhdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: YRor3DEc2DeqEMKvPf/RsvvmiCY=
+
+Name: kotlin/collections/LinkedHashMap.kotlin_metadata
+SHA1-Digest: /vgtvho1m+mdI6OL1kBP9mr2QeU=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: 8DhCKM901+6pinW4/TojpvhGLRw=
+
+Name: firebase-measurement-connector.properties
+SHA1-Digest: ALsd+PHLMqKBejz1ugyvVgygMKo=
+
+Name: res/drawable/tooltip_frame_light.xml
+SHA1-Digest: pzGywlIQaehwBWxS1vS72VaAM9k=
+
+Name: META-INF/androidx.slidingpanelayout_slidingpanelayout.version
+SHA1-Digest: 8XqSeewL8jyWeo+bFTBl26J7vD0=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: GBjPjNj+EsQ4zLqMyOCjz5LUA90=
+
+Name: META-INF/kotlin-stdlib.kotlin_module
+SHA1-Digest: GvYT71VabTKaYlBpmuBMYfwZt7U=
+
+Name: kotlin/coroutines/RestrictsSuspension.kotlin_metadata
+SHA1-Digest: 8YKg8i3IbCCVirQmLQfp5NnS/A8=
+
+Name: kotlin/ULongKt.kotlin_metadata
+SHA1-Digest: qo3Ds+3sJXWRD3wvg2/Mi8SM0gw=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: Syjf1WOGXYnoSy9XVDy49z2PpVc=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: eDN7NBpxqO5BeoZc7vgK8/nFm14=
+
+Name: res/drawable/common_google_signin_btn_text_light_normal.xml
+SHA1-Digest: EKqAIoHLBMOpJSEkPhXQlxkbv3Y=
+
+Name: firebase-core.properties
+SHA1-Digest: ebUITWAmCF53z2c1OTWPBq+w9DM=
+
+Name: kotlin/collections/AbstractIterator.kotlin_metadata
+SHA1-Digest: UyyWzlrdXI8ZzY91M67WKoxWvPE=
+
+Name: kotlin/text/DelimitedRangesSequence.kotlin_metadata
+SHA1-Digest: 5VoMyc5IPD3GgE8ZZ7C2VNwIfX0=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: 6HHq6ho9WzMHZQyJ3+YbSbrpNCk=
+
+Name: res/drawable-v21/abc_ratingbar_small_material.xml
+SHA1-Digest: rfpHwzbhmOeQ11kX0U4I3RKcYNM=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: 3ND4OZzv5mP2vLikYmWm8WEYX2c=
+
+Name: kotlin/UnsafeLazyImpl.kotlin_metadata
+SHA1-Digest: Y17P1KlnSkCPgSBw74SSHMfNd/o=
+
+Name: res/color-v23/design_tint_password_toggle.xml
+SHA1-Digest: ufrfFmY3zUOLnXlkB+w4O/yxnp8=
+
+Name: res/drawable-xxhdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: qCddjZI8yABkWFvWCWlg+bQVD7M=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: 92qdx8cGJx6dvA5r5cdc0oJduIY=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: iHSmoed/iXLMYG1Wapa0CvCYopQ=
+
+Name: kotlin/collections/SlidingWindowKt.kotlin_metadata
+SHA1-Digest: /5Fj+9iUtsZwbcS6AcOVP6ubyLE=
+
+Name: res/drawable-xhdpi-v4/design_ic_visibility_off.png
+SHA1-Digest: PLUT4gbv09ufqiF1gOmlNMFSycw=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA1-Digest: ZL2GYoWwovCshIK8vJa7pBb+PGA=
+
+Name: res/color/mtrl_tabs_ripple_color.xml
+SHA1-Digest: KYFg5WmsuuH09F7Y48H4zZWyvd4=
+
+Name: res/layout/design_menu_item_action_area.xml
+SHA1-Digest: SvslXhHLMEtfWoXc4AnsI7BXglU=
+
+Name: kotlin/collections/IndexingIterator.kotlin_metadata
+SHA1-Digest: 2GwI7hkvS4nI6HhaO7HReHD0KGI=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_light.p
+ ng
+SHA1-Digest: LPzJBkRhmf8/nsQ5Vq0WxY+JwZE=
+
+Name: res/interpolator/mtrl_fast_out_linear_in.xml
+SHA1-Digest: 4dU3vDJf23lwLyozUZyOZcBbgiE=
+
+Name: kotlin/coroutines/experimental/CoroutinesLibraryKt.kotlin_metada
+ ta
+SHA1-Digest: NAsf+oYtjo+fLeuJs3gieKnhB94=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: T+OO/dNx4XCc2x8+QzJBNygTq5M=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: EmJpVhbB6cz/PQADmxVzyVNMusw=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_dark.pn
+ g
+SHA1-Digest: fiRZ0U2FjEPerJP4FDcGLQB24ek=
+
+Name: kotlin/collections/EmptyList.kotlin_metadata
+SHA1-Digest: WDwjnhosXN7d5DZzfO3tkTz7XSc=
+
+Name: res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: tg/ZfvFiuyy+TqJl+eDBXYQZrtI=
+
+Name: res/layout/abc_popup_menu_item_layout.xml
+SHA1-Digest: NsMl5Tf63DPMMjDOLqKg+3ZdJMM=
+
+Name: res/layout/design_bottom_navigation_item.xml
+SHA1-Digest: zwansWd21ZXFf5Wg0tQuIrk/oAQ=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: mmQqcznq/m4DDsuC52g4NiTzwA0=
+
+Name: res/layout/activity_license.xml
+SHA1-Digest: vwSST0dayNKLnTB/b5t8x7eZLrs=
+
+Name: kotlin/BuilderInference.kotlin_metadata
+SHA1-Digest: +15aPL6NpVaxdGfnqQXr8Nlt7rI=
+
+Name: res/drawable/abc_ic_clear_material.xml
+SHA1-Digest: HFqGGlBrtaO1kHS2uVeCErggFm0=
+
+Name: res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: 1PoTb0R/DWh9Y9iHqKfom1M0T6U=
+
+Name: kotlin/WasExperimental.kotlin_metadata
+SHA1-Digest: Z5TKW6KNx2EXztpS73mYX7hLDws=
+
+Name: res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: uB7REON9ILEk2V7hLykV0H8YZVw=
+
+Name: kotlin/collections/EmptyIterator.kotlin_metadata
+SHA1-Digest: nAF3MHExlpfAEpd3rMr8r9e9y2Q=
+
+Name: kotlin/collections/UShortIterator.kotlin_metadata
+SHA1-Digest: ApCPWnYqXBhsbJqRALBUSy9Zdi4=
+
+Name: kotlin/collections/MapWithDefaultKt.kotlin_metadata
+SHA1-Digest: I/ZsHsf7Cu3Da+zOtqnzOcXkBXM=
+
+Name: res/layout/abc_alert_dialog_material.xml
+SHA1-Digest: N2+KyDAZjHrCbAqDVcbNGOkdBUQ=
+
+Name: kotlin/sequences/SubSequence.kotlin_metadata
+SHA1-Digest: SHL2FivxIWtviznd/Modl6AYmq0=
+
+Name: kotlin/text/Regex.kotlin_metadata
+SHA1-Digest: whsI7I6Gu2zuAs/UP22onpg/9Ts=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_round.png
+SHA1-Digest: i4HLG3YZBG4oMIKqiN66lGqAhU4=
+
+Name: res/drawable/rounded_button_background.xml
+SHA1-Digest: XeDx0D2bBkPE/BOOsD5+mwvJU2c=
+
+Name: kotlin/collections/IndexingIterable.kotlin_metadata
+SHA1-Digest: fYvXlmXO7fzgEHaF3BVCJ7EWnZA=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_dark.pn
+ g
+SHA1-Digest: /TI7hssPdesAJc4lzg4Ty4/wCGs=
+
+Name: kotlin/UShortArray.kotlin_metadata
+SHA1-Digest: 3oV6EJI1b2K+6d/U/0w21mIpaas=
+
+Name: res/drawable-v21/avd_show_password.xml
+SHA1-Digest: WVPJJGlSlPeGbqvj9hqbvzv54TY=
+
+Name: res/color/abc_tint_default.xml
+SHA1-Digest: MkhNrSaaM+FyQaNRj1MQh0NlDho=
+
+Name: res/animator/mtrl_fab_hide_motion_spec.xml
+SHA1-Digest: BMH9hyyZgKk2s5r5/qeObPTZRJ0=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: TtOrq/UIIsS/CD9lE22K52OFbRk=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: I0mWJRAs02Uqa4cRGnhl0DCYnV8=
+
+Name: kotlin/ExperimentalUnsignedTypes.kotlin_metadata
+SHA1-Digest: SnjoU0upmDNfwdcvgdKHKguKi/o=
+
+Name: res/animator-v21/design_appbar_state_list_animator.xml
+SHA1-Digest: SYZ1ThpN8Mb1wVzXCr1BAOQwMew=
+
+Name: kotlin/KotlinVersion.kotlin_metadata
+SHA1-Digest: lc6tezVen5bX9yKaeZPMNSMdtoY=
+
+Name: kotlin/UShort.kotlin_metadata
+SHA1-Digest: H3XFF/7iw9eRHXa47SWFL/UPZSU=
+
+Name: res/layout/messenger_button_send_white_small.xml
+SHA1-Digest: ZrRjO7s/KFkR5N8p/CMWs+SKRoM=
+
+Name: kotlin/experimental/ExperimentalTypeInference.kotlin_metadata
+SHA1-Digest: YJg4mUMxq5gzI9MT0zclf1DR4q8=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: KlzG3JqNbUR49SiNBicsCPVTmfE=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: Qgvko8tYzI3XirPVbeipvcFF07I=
+
+Name: kotlin/coroutines/experimental/CombinedContext.kotlin_metadata
+SHA1-Digest: w2mq4/sQoZvGl6BJaQcK7aLMIFg=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: LmtD5oCqgnIFlZScdCNJQkVoGbI=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: EMxDFiEsK4+RTCIbC4oR32I7nnA=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.
+ 9.png
+SHA1-Digest: N3ztPezsieL5lY41jFlGM4MGBtM=
+
+Name: res/color/mtrl_btn_stroke_color_selector.xml
+SHA1-Digest: c9g3xf100YarTN9SPx1LxBHzVMQ=
+
+Name: res/interpolator-v21/mtrl_fast_out_linear_in.xml
+SHA1-Digest: lJ4oJP41NTEeG+2tXbw0YxNRjeI=
+
+Name: res/drawable-xxxhdpi-v4/design_ic_visibility_off.png
+SHA1-Digest: 2AdUk7Q9ABNaH6um67C9XjK6Gyw=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: BLi7vk5iV8m6Hxycj8yUxHnJTpw=
+
+Name: kotlin/collections/ReversedListReadOnly.kotlin_metadata
+SHA1-Digest: HP6xDibG3lhKGalOYd/JrBKBxkA=
+
+Name: kotlin/contracts/Returns.kotlin_metadata
+SHA1-Digest: p+1J8bu+qUM/8QqzdwIcdhyzzn0=
+
+Name: play-services-ads-identifier.properties
+SHA1-Digest: e9Ka5AwDb5gYEJGh+fs+gSqkLL0=
+
+Name: res/anim/abc_slide_out_bottom.xml
+SHA1-Digest: K4dOESX0/Iaf8jCPGifF+oPzNnA=
+
+Name: res/drawable-xhdpi-v4/design_ic_visibility.png
+SHA1-Digest: skT6kvckqAQPZd0Myhabm3K2rYo=
+
+Name: META-INF/androidx.legacy_legacy-support-v4.version
+SHA1-Digest: e9wci7bIIXJTAFibxq9OhTmVMtI=
+
+Name: kotlin/SuccessOrFailureKt.kotlin_metadata
+SHA1-Digest: z5v+zHkuvJgNrGkL9QXXPOeJ1do=
+
+Name: res/drawable-mdpi-v4/com_facebook_close.png
+SHA1-Digest: 61FQEYKaZMANLUACdgsi+QH0lBg=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: inKiiAaRqdYVz1OEfHB1GSgHGIg=
+
+Name: res/color/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: En64A/Pxt3pVtNnF6Cp9p6DZ3EI=
+
+Name: kotlin/jvm/JvmName.kotlin_metadata
+SHA1-Digest: RdSUTNCVOgDCTnYX0QAV66/650A=
+
+Name: kotlin/contracts/ExperimentalContracts.kotlin_metadata
+SHA1-Digest: fdPK4KPPXaffddufm/7v/dx7WMg=
+
+Name: kotlin/coroutines/CombinedContext.kotlin_metadata
+SHA1-Digest: NIIcTz0T1tcjFhWjVS0QyGyGKig=
+
+Name: res/drawable/abc_item_background_holo_light.xml
+SHA1-Digest: 1IftdAO1RUfXQmQ6pf/MdJXB8cI=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA1-Digest: RDK0Vd9NbjOTIQ8SHI2hPdH3rn0=
+
+Name: kotlin/sequences/Sequence.kotlin_metadata
+SHA1-Digest: LAd5ALXb/hSZTSDLG2HNbrTZm64=
+
+Name: res/color/mtrl_text_btn_text_color_selector.xml
+SHA1-Digest: d521MzQUh7S+v2173df8NNl4xOM=
+
+Name: res/drawable-v21/abc_dialog_material_background.xml
+SHA1-Digest: 0uawKc8wj2d1LfvFKVixknV54D8=
+
+Name: kotlin/collections/MutableMapWithDefaultImpl.kotlin_metadata
+SHA1-Digest: Oiwx81V99PuK6eYiR48jKHiCFfs=
+
+Name: kotlin/collections/ArraysKt.kotlin_metadata
+SHA1-Digest: aB2sIDJOdFa40pPYoVuiUwN+I9w=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: RYHba4B0ptNAx9F18dqMHUfmYXM=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: UscVpd7V3jMjLzVpfsG2IbdRqvY=
+
+Name: res/layout/com_facebook_tooltip_bubble.xml
+SHA1-Digest: zkgakTRwYIFT85zYdmxG9nmNN7I=
+
+Name: res/drawable-xhdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: /HDLqKYSwxPWi6ihR75E/oot/mo=
+
+Name: kotlin/collections/EmptySet.kotlin_metadata
+SHA1-Digest: t7LkyNLn3ev7EKK0xSHFtAJ3884=
+
+Name: kotlin/ClassCastException.kotlin_metadata
+SHA1-Digest: i9As+uwiGm3Wk996EZKwMR+NvjI=
+
+Name: kotlin/UByteArray.kotlin_metadata
+SHA1-Digest: 5Jrjmp1dc2MVctQ5u0h1gFn47SM=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: MWg8zWPMQlPCcPM2lVfHekNaXPE=
+
+Name: res/drawable/abc_text_cursor_material.xml
+SHA1-Digest: qyd6Lafmf2lCdzJDDr8HUp42BC4=
+
+Name: res/layout/messenger_button_send_blue_large.xml
+SHA1-Digest: deD5yvqs4dfFmcjNEgvkoJytgZ8=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: ZMcwudVDoUT8fuUQX58XOmOX7Qk=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: 9nUV5uGG9nx8q07XftbT3Na7NqM=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: M5uPxBtgV+CMfjCXzk/6+os9DZs=
+
+Name: kotlin/collections/AbstractList.kotlin_metadata
+SHA1-Digest: cr+oLQss/lpbLyguI7Bjfpk2ESo=
+
+Name: res/color/design_tint_password_toggle.xml
+SHA1-Digest: 3ExNlMXLqDLunVnh0RCCIPYgByE=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: cBaWjt2zLtdxclqe954OVRMeNeY=
+
+Name: kotlin/sequences/DistinctSequence.kotlin_metadata
+SHA1-Digest: 6mRwB3n+koZmR4OGmRtUCLfOM+A=
+
+Name: res/layout/abc_list_menu_item_layout.xml
+SHA1-Digest: wUzGd8SshS/57BUISXCLS3et8V8=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: Ez3WCGnJwPKCv1TiKa5gtNlhb1E=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: Fjutt+gOkVGWRcWFLVw0yec4eGI=
+
+Name: res/drawable/abc_btn_colored_material.xml
+SHA1-Digest: p82oNDVX7CkPeGP2uM1tS0GJYX4=
+
+Name: res/drawable/abc_list_divider_material.xml
+SHA1-Digest: N2II2or3Fyfp3Q90Zjif6w82sK8=
+
+Name: res/layout/abc_list_menu_item_radio.xml
+SHA1-Digest: 8XoLtnm2iyVoQl3QVPVbgbT6fqU=
+
+Name: kotlin/sequences/SequenceBuilderIterator.kotlin_metadata
+SHA1-Digest: sayZz5Azizb0Iw0TKCQm01t4O8Q=
+
+Name: res/drawable-xhdpi-v4/com_facebook_close.png
+SHA1-Digest: HyDKgCqQszzjKxyOPYjtAAAuzTs=
+
+Name: kotlin/comparisons/ComparisonsKt.kotlin_metadata
+SHA1-Digest: fI7uNjYnPLqtn9enbQuipVgnbFo=
+
+Name: res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: y+Pc5W7HBjAwSn+Lz6UUjN2bUaQ=
+
+Name: res/color/mtrl_chip_text_color.xml
+SHA1-Digest: 8h4ermTGdexbfkxJTE6dEWYwdSs=
+
+Name: res/color/abc_hint_foreground_material_dark.xml
+SHA1-Digest: oxchX2e+NvDhaMRylkYX8VQW4MM=
+
+Name: kotlin/ranges/ULongProgressionIterator.kotlin_metadata
+SHA1-Digest: 1mfWzCGE6Uhxtx6mHV5jURRCmVY=
+
+Name: kotlin/ULongArrayKt.kotlin_metadata
+SHA1-Digest: nuW37FRwL60qVR/Ll2uEty5ZmMI=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png
+SHA1-Digest: zwcMW0GH3RqmlBghFwMH6OEhqXQ=
+
+Name: res/layout/abc_action_menu_layout.xml
+SHA1-Digest: Dl66JoELA+Ov5YW1o22lr/AXbWI=
+
+Name: kotlin/reflect/KMutableProperty.kotlin_metadata
+SHA1-Digest: MLhILFcefgALbZorP0XBhEZA0eY=
+
+Name: res/layout/abc_list_menu_item_icon.xml
+SHA1-Digest: b4LbVO+tEfw9FyyjiXkHKM16Zcw=
+
+Name: kotlin/internal/InlineOnly.kotlin_metadata
+SHA1-Digest: X62Dr9Wm+Z/QCRcoVVVw5w8QTCo=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.p
+ ng
+SHA1-Digest: tN37mpZFNZcylFurq6TQZxyoMmY=
+
+Name: res/layout/notification_action.xml
+SHA1-Digest: 9B7z331yUJPJQXES5zgga8NkSwg=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: 6JEEiIANYSHkg6Vs8NDHXlOF7uY=
+
+Name: res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.p
+ ng
+SHA1-Digest: HAoGA4PggQx4VxahbC4SGJADOVg=
+
+Name: kotlin/text/UStringsKt.kotlin_metadata
+SHA1-Digest: h53NX6RJS2BP3Qmfi8ipcXmN8go=
+
+Name: res/layout/com_facebook_activity_layout.xml
+SHA1-Digest: lr/jd64C6ZhqJNo4YBB/EQP7gWc=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.pn
+ g
+SHA1-Digest: xOcOo1PN4m6QjrnSd4OxQbea05g=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.pn
+ g
+SHA1-Digest: mbRIeo7PtTl92MeAlIfy/mtUEPI=
+
+Name: kotlin/collections/AbstractMutableList.kotlin_metadata
+SHA1-Digest: 68o1z3wKCvz1lIcmT9z+Lw9hsBE=
+
+Name: res/drawable-v21/abc_list_divider_material.xml
+SHA1-Digest: p1h+FM9B/zf0IwcFDoo+bZvJ7JM=
+
+Name: kotlin/collections/Grouping.kotlin_metadata
+SHA1-Digest: d2PNFraQB30IDdC506tZ2YwKdX0=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: 4ujcSC4Blk4sOy0+A2+f9R5ecyE=
+
+Name: res/animator/mtrl_fab_show_motion_spec.xml
+SHA1-Digest: TyG7jqiyr9QouP3ZnXYpua2r5j4=
+
+Name: res/anim-v21/design_bottom_sheet_slide_in.xml
+SHA1-Digest: UhMpCG5TheRllKo8xLieAQe7mws=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: G1uzqQ7UaV7jhbp84LRK1WGbP3Q=
+
+Name: res/drawable-xxhdpi-v4/design_ic_visibility.png
+SHA1-Digest: 4za58qLqqYg1UtRMVA/65pOzTWo=
+
+Name: res/drawable/background_gradient.xml
+SHA1-Digest: 8r8zxQzbrJ1lCeaRhehyDeFyum4=
+
+Name: res/drawable/common_google_signin_btn_text_dark_focused.xml
+SHA1-Digest: YOYXOneRLvRAQynnMrf7AgqhGmU=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.pn
+ g
+SHA1-Digest: 9jOcXJqjNh73JreFrQw2NYuvFa0=
+
+Name: res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: D806s4mZTRR5LOVRtIftkpFED1M=
+
+Name: res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: LPRROwr/7LxP9tQllZxWanbEwEk=
+
+Name: kotlin/UIntKt.kotlin_metadata
+SHA1-Digest: BTKpK9T4MdsRas+E8gPDeB5dQPQ=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+SHA1-Digest: QmeO4XUWQssq7UOePsOcCnXMg80=
+
+Name: res/anim/abc_slide_in_bottom.xml
+SHA1-Digest: 9HFvL81dL6a9Qgu81Jf5nuqFj00=
+
+Name: res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: Hyjwywp5qEx6eOyYXnWHU1mMdL8=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: sDtdsD90iXxHqIGUhRqx32wyaPE=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: QbDpX67R5eyTWuNm150bgcl3Sgw=
+
+Name: res/color/mtrl_tabs_icon_color_selector_colored.xml
+SHA1-Digest: fErZ/YA0566LLaCpMWcuBdWFrp0=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: ahL1IX+Xa3VHwxUrKeuJQsGU4Rs=
+
+Name: kotlin/sequences/FlatteningSequence.kotlin_metadata
+SHA1-Digest: oxCWuuivUX8vIZRapUahzh2MBeg=
+
+Name: res/drawable-xhdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: CWlG2ZRWkmMjz/kpuIT6MbBkT+M=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: ufH0dp4+TFrpIbNoodBKGY5C95Y=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA1-Digest: Y+cu37p4CBtJ4jYCQXdeOIUJG1Y=
+
+Name: AndroidManifest.xml
+SHA1-Digest: SSo8c3fUqFMwVpPFZ8MN3viq7t8=
+
+Name: kotlin/comparisons/NaturalOrderComparator.kotlin_metadata
+SHA1-Digest: XkDh0VN5sjdrWLOQiKCu7Pny/EU=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA1-Digest: 26wJOF2L4EU+Q7gOcPwK2zQhcUQ=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: 4JsTvfBdbaRSqVTy3mD7njRhb4s=
+
+Name: res/layout/abc_search_dropdown_item_icons_2line.xml
+SHA1-Digest: 2MEiwFavq9zvcMOK4QAgQ+yLsDo=
+
+Name: kotlin/js/JsName.kotlin_metadata
+SHA1-Digest: S5n8/Z3OTTEu0AoaGSYLyavTiPI=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: m00Wj6Inxz/EKEeNQdJaHcF1hy8=
+
+Name: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: h5sYCFnMFVk+Imcy7T4AFfYFQfM=
+
+Name: kotlin/IllegalArgumentException.kotlin_metadata
+SHA1-Digest: ss8nye5dhzKkUxWXVv6UVTCaRSA=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: skfmh8AKXvj2Y90RQYRWGn6cYvs=
+
+Name: res/layout/com_facebook_smart_device_dialog_fragment.xml
+SHA1-Digest: GJC2r38lsNxFYZCcpjZgzerjSdA=
+
+Name: kotlin/internal/ContractsDsl.kotlin_metadata
+SHA1-Digest: ANUhgbNE7Xe0WvGmbvh9WSIrVCI=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_normal_
+ background.9.png
+SHA1-Digest: jd3cezUTiBvxSh5v1sPP+BzkZTs=
+
+Name: res/drawable/com_facebook_send_button_icon.xml
+SHA1-Digest: yf0kC/W3OJsqPZFaV2DjCi5z4Ds=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: iiRuSe+xNzTgQxkB4W0Qu8vt3+w=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: VQ3ROCDKtpa01GsmmQdwjVZgjeU=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: qYgTg3BoAGnoPNnUolF4WnQSbIo=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_light.p
+ ng
+SHA1-Digest: Dqkh9sO8jeixbUIrngveNDs1Q7w=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: 4I3x9UHH+eskJQGXDUb2z+F6rrA=
+
+Name: res/layout/notification_template_lines_media.xml
+SHA1-Digest: W8JmiAse9H3zxEXILCafdCJGT0o=
+
+Name: res/layout-sw600dp-v13/design_layout_snackbar.xml
+SHA1-Digest: Qy5Cf/45DfDZbPpgFu4g7YtZfMA=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: zfh5PyI9Lqjbn44yzO7hvkJSsfk=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: pIyZCVrTOqpTmBSlPcfEpBjoxJ8=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: jEtv5fNe5zMTwAdDEwTqqcIg9Bo=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: Imav8A4nzovU5HxXI3ZOD/E0MIs=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: VW+74R1Hvl4mKIUXFrQ1+5K+/cE=
+
+Name: res/animator/design_fab_hide_motion_spec.xml
+SHA1-Digest: 07grLBIY8oagj5LD62VWXapAMYo=
+
+Name: kotlin/LazyThreadSafetyMode.kotlin_metadata
+SHA1-Digest: H93931vgwzMkyHwWao5U46kBxnI=
+
+Name: res/layout/com_facebook_device_auth_dialog_fragment.xml
+SHA1-Digest: 7mtK319/+cd7L8HPY5GJF5NU/3Q=
+
+Name: VridgeApiProtoDefinition.proto
+SHA1-Digest: mwp09wZH+Oqrfzy4veo2rIX56j0=
+
+Name: res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+SHA1-Digest: Sj8nOJwyV1zJKP5X51PQPXAQYP4=
+
+Name: kotlin/NoSuchElementException.kotlin_metadata
+SHA1-Digest: n+Ohw3QsaBYg/G6YDIUVmOfpl5w=
+
+Name: res/drawable/abc_list_selector_holo_light.xml
+SHA1-Digest: vECwGWhAW1UvlHbz4UKuNZrKVUM=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: ingvV99yU8o+utOuZ5On3REh0eY=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: Z4Kr7K7tEhc64A1hcq3GRvZFTII=
+
+Name: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: Es6oBCiowN0wRwOhe4WNu1jjzYI=
+
+Name: res/drawable-v21/$avd_hide_password__2.xml
+SHA1-Digest: +0kFm3kB3Nvt28B6gY+JfcOBK4M=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal_b
+ ackground.9.png
+SHA1-Digest: RPPFY1xL4+v06nOsAVhw/Lsc5Zg=
+
+Name: kotlin/sequences/DropTakeSequence.kotlin_metadata
+SHA1-Digest: T+4IO/OLnlL8QSj8bCHe/gA7ZWg=
+
+Name: res/drawable-xhdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: Odk0wSbJp0hyQ3RZGhgf+2IXqBU=
+
+Name: res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: o8PDapEHi9ySDY8++YbNTr1N4yU=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: nxgIKN78ph7G5kRBG/jwQPUEOYg=
+
+Name: res/color/mtrl_btn_ripple_color.xml
+SHA1-Digest: 2XrOctrSHyC35vssE+phqiCSZXI=
+
+Name: res/drawable-hdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: norYTkKX9AA8+/rsxITccOy66xw=
+
+Name: kotlin/AssertionError.kotlin_metadata
+SHA1-Digest: iV1nHr0uoKvPoHAVJwZG8D5SQe8=
+
+Name: kotlin/text/Typography.kotlin_metadata
+SHA1-Digest: 2iCvBKpBaD8QMOHNsOkV3GcMApk=
+
+Name: res/layout/select_dialog_multichoice_material.xml
+SHA1-Digest: vrf2LeyQlXGCr+fdbxSZDYuM6Rs=
+
+Name: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: hd7Xhf7r8tiMaj3TA7e8mD5AaWk=
+
+Name: res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: ycg1UT1YaS54oCh8MYyLZZHeY1w=
+
+Name: res/drawable/settings.png
+SHA1-Digest: ZTD+4Rqlm7pHfEKXa/BOzLjL4DM=
+
+Name: res/layout/abc_action_mode_bar.xml
+SHA1-Digest: mobhIdydMISCj5iJuNJd+E1Enu4=
+
+Name: res/layout/notification_media_action.xml
+SHA1-Digest: ZQA34jyScKFdZ4i+gY4m/w6lVgQ=
+
+Name: res/drawable-anydpi-v21/design_ic_visibility_off.xml
+SHA1-Digest: QI2CVZai5Z0hz6sLye2RauTEVPw=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha
+ .9.png
+SHA1-Digest: Ymw3oxH8e630M/93vdNGnpVE8hc=
+
+Name: res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: dwSvORL1Qk8clJtQs9C0N0LJ7TE=
+
+Name: kotlin/jvm/Volatile.kotlin_metadata
+SHA1-Digest: eMs11kiTOguLYzSCBTUBjuBc7uA=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: ax5FNeazE4MliK4rtD/ZdnnN0e4=
+
+Name: res/layout/messenger_button_send_white_round.xml
+SHA1-Digest: Hsrx4jNVB2ox34D9uVJqHwkCa9g=
+
+Name: kotlin/coroutines/experimental/SequenceBuilder.kotlin_metadata
+SHA1-Digest: BjKi0KH67DTokE5awQUOxEGsXqo=
+
+Name: res/color/abc_tint_seek_thumb.xml
+SHA1-Digest: IoDok5mkpe/EJi7L5/Yz7R2IUlY=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: 3cGsKipfgybfWKKMdG932/zCITU=
+
+Name: kotlin/text/StringBuilder.kotlin_metadata
+SHA1-Digest: V7FkiRVV3u+oF971UEQkeL40JtA=
+
+Name: res/layout/abc_list_menu_item_checkbox.xml
+SHA1-Digest: ORQgGKSluG0j/mp6nwZsH13AX64=
+
+Name: res/color/abc_secondary_text_material_dark.xml
+SHA1-Digest: hITgDSk4Cu4flpA8WJsNFM5xouw=
+
+Name: kotlin/text/CharKt.kotlin_metadata
+SHA1-Digest: MvQTGZ/7GdEJmKaHaLYZJzjJ288=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: Sd1OkxgWYvHeM4ODIZu3S1hWhJQ=
+
+Name: res/drawable-v21/$avd_hide_password__1.xml
+SHA1-Digest: 8BMOi+m/kk/5+d4rVSTRbbnP4rc=
+
+Name: kotlin/UnsupportedOperationException.kotlin_metadata
+SHA1-Digest: qvrTJQDWzWU4AiruqJBO8c5kSHc=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: ehXR0id2qmpKXDOMM66scpMAeFg=
+
+Name: res/layout/abc_tooltip.xml
+SHA1-Digest: LSS04LuONTCwig3LzCi0JNd9fe4=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: OdP7A+E6BkFvIe4CYZ3B3GbAUlU=
+
+Name: res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: m422YztLJrO2NLTVifJeL568oAY=
+
+Name: res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: DXMcCB186qNnX/Zf/C4wPDffMps=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA1-Digest: +AyAuXh5mnxoNn80YAwjOmyQxKs=
+
+Name: res/drawable/common_google_signin_btn_text_light_focused.xml
+SHA1-Digest: 4qjRZVTQRp4mPPRqx9nqyDKhw9k=
+
+Name: kotlin/coroutines/experimental/EmptyCoroutineContext.kotlin_meta
+ data
+SHA1-Digest: WykHsWImAZDcNqCJBWZwpihGPA4=
+
+Name: res/layout/notification_template_media.xml
+SHA1-Digest: LanK91c7bIhQlUrvcx+TA8HwcFE=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: rSfiuPx2H1NYOeY4GaO1qwFYRjE=
+
+Name: res/layout-watch-v20/abc_alert_dialog_title_material.xml
+SHA1-Digest: Ao9ad4TCPSIectbSYDIpSIxa52U=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: MMbSz4/uGhdnvziZg4e9XLvFodM=
+
+Name: kotlin/text/MatchResult.kotlin_metadata
+SHA1-Digest: mzCmDr7/+8OQbvaJp/paw130+d8=
+
+Name: res/anim/abc_slide_in_top.xml
+SHA1-Digest: AGqfPFPpkMrgsWT/Y4npfm+Afas=
+
+Name: res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: FjXkcxgdG75XVKfNu0tCMcMe29I=
+
+Name: res/layout/messenger_button_send_white_large.xml
+SHA1-Digest: C7ZYoi1Bdcixmfn+3FGRP92MA6c=
+
+Name: kotlin/collections/AbstractMutableMap.kotlin_metadata
+SHA1-Digest: Tx5u/nk6R32FdI1fz8oCe/aqxpk=
+
+Name: res/drawable/com_facebook_auth_dialog_background.xml
+SHA1-Digest: 4f/TMumiM7zqRozh+WAgILoDxc8=
+
+Name: META-INF/androidx.appcompat_appcompat.version
+SHA1-Digest: Q82O8vXFHwteVUsLsa5xZBp0MsI=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: ZE5Kb+qhNnHUzGt7zYesWj8YK3E=
+
+Name: res/color/abc_primary_text_material_dark.xml
+SHA1-Digest: QmGBS/QEa3DcM1EVltkxQMEDAXE=
+
+Name: kotlin/collections/AbstractCollection.kotlin_metadata
+SHA1-Digest: kuMJKvfPrsPkvVF6dGTMbahvrKo=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: mg9OpmzktBTqfNszFyJW9Izup2k=
+
+Name: kotlin/jvm/Synchronized.kotlin_metadata
+SHA1-Digest: ZYRUW+bpZP11psko0xh7jQGreIk=
+
+Name: kotlin/coroutines/experimental/intrinsics/IntrinsicsKt.kotlin_me
+ tadata
+SHA1-Digest: e2DNcKW1rAtCxYeSAHnFpRiZdbc=
+
+Name: res/drawable/messenger_button_white_bg_round.xml
+SHA1-Digest: 8EzVZU2u/eu88raauFXF9jgFtGA=
+
+Name: res/drawable/messenger_button_blue_bg_selector.xml
+SHA1-Digest: BPETDAx55KPcA/GpFapRJvuXu5A=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_dark.pn
+ g
+SHA1-Digest: TWJ4YMb7c96rITpTcqssmbAKTHw=
+
+Name: res/layout-v16/notification_template_custom_big.xml
+SHA1-Digest: R0YjwxYro2grHclgQYQRydMylxU=
+
+Name: kotlin/sequences/TakeWhileSequence.kotlin_metadata
+SHA1-Digest: o+kY3TAErXJszJjY1d4LFhgDs8E=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: B471RLaIIryCMz2mL4At7tm2DKU=
+
+Name: res/drawable/design_password_eye.xml
+SHA1-Digest: Vk2gFlWXkahc0b7efNAD2iGz3Po=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+SHA1-Digest: l6V40h1Kq8Tu3O9lUBPWpUqJtoc=
+
+Name: res/drawable-v21/abc_ratingbar_indicator_material.xml
+SHA1-Digest: snL5F+IkKj7GzZbRtruKvvtJ3cQ=
+
+Name: kotlin/contracts/ContractBuilderKt.kotlin_metadata
+SHA1-Digest: CW3Yh8pKZqp62M3Nssu6Kujb8fQ=
+
+Name: res/drawable/abc_textfield_search_material.xml
+SHA1-Digest: zMj4N/7tNVgPjAS6NV32pBk6yCk=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA1-Digest: Vffy99qCvdOKsLWLgZ+DyccV1kk=
+
+Name: res/drawable-v23/abc_control_background_material.xml
+SHA1-Digest: sUscZBtxIFyVbEGABH0M7CdChA8=
+
+Name: res/drawable/com_facebook_button_login_logo.xml
+SHA1-Digest: tVP25kb2Vz91+150LpuPiM7vcHY=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA1-Digest: poGZm7IDwUnkQwl7MPyRqH6B9RE=
+
+Name: res/drawable-v21/abc_btn_colored_material.xml
+SHA1-Digest: dDZ6J2togZ7P9J7hdDl3UOQFk9I=
+
+Name: kotlin/random/URandomKt.kotlin_metadata
+SHA1-Digest: pw2upEakY5k4pQGcnvv4jwn7nK0=
+
+Name: res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: Jrc7Wnxi6R1ydjCdOBfCkiBqY5s=
+
+Name: res/drawable-mdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: jaCqE8RSPyJL2tSTf5ctOZ8Wkp8=
+
+Name: res/drawable/design_bottom_navigation_item_background.xml
+SHA1-Digest: pELun0w2EQSSyVFs2HgpoXhJ1UU=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: jz/B6EDUP81CMkk6OyDhBLizPLY=
+
+Name: META-INF/library_release.kotlin_module
+SHA1-Digest: GUbotXNNx3uh5KDdLaDFUcrBqwM=
+
+Name: res/color-v23/abc_tint_default.xml
+SHA1-Digest: iH+7CSqQV5wuHEpedR+vKOzgiWg=
+
+Name: kotlin/Error.kotlin_metadata
+SHA1-Digest: nADLimjGoexzp6KdUqVCM2q/75o=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_normal_b
+ ackground.9.png
+SHA1-Digest: kbA80FQbhmdT+DuPA+ZqJXsMpJ0=
+
+Name: kotlin/HashCodeKt.kotlin_metadata
+SHA1-Digest: IfIrf1lRa7oqW1kRaeenuWfLFCU=
+
+Name: res/animator/mtrl_btn_state_list_anim.xml
+SHA1-Digest: LESzr1CtRKlADzbffr5So0tX7JE=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: 0GuRRVcADT9V2v7vRrtNS+PYSaU=
+
+Name: res/layout/abc_action_bar_up_container.xml
+SHA1-Digest: mu+kwGD2fPpZ7c/+0FF49chMWKw=
+
+Name: kotlin/sequences/TransformingSequence.kotlin_metadata
+SHA1-Digest: XXTwrq/AXKKVsjx0YSXqJRKK124=
+
+Name: res/color-v21/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: cFmwpLrJ3gdXr630E50TDaqjDI8=
+
+Name: res/layout/abc_cascading_menu_item_layout.xml
+SHA1-Digest: Kb8KcJ3U9j71V63PooXXxzUvpgs=
+
+Name: res/color/mtrl_chip_close_icon_tint.xml
+SHA1-Digest: GuxOwJwe3ZsFFx7NOF5uutDilak=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: 5wFs2KGw/zQBY1VC5Mh73N/bfok=
+
+Name: kotlin/UByte.kotlin_metadata
+SHA1-Digest: vjMM5R5vvB8dcLRnoLcyUGmbMiU=
+
+Name: kotlin/reflect/KClass.kotlin_metadata
+SHA1-Digest: xiQstvwAlwsSos+BTNYRR0gKovc=
+
+Name: res/drawable/mtrl_snackbar_background.xml
+SHA1-Digest: D3EzQf7sD6Ek6J3I9NP7QinQ/pU=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 65aQz5QMXj+UAVHCsbn073ly7KA=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: CzpRivZempVvzmfwvgkctEgqizQ=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.pn
+ g
+SHA1-Digest: wzlLADqjiVPgETt2fCrNA5UeIRU=
+
+Name: res/drawable/abc_ic_search_api_material.xml
+SHA1-Digest: XKCgJ6AE+uN66r5ZuZyZOJZTNAs=
+
+Name: res/drawable-v21/avd_hide_password.xml
+SHA1-Digest: 9UoaKdimovMIy2XARKx3Ke3QTfY=
+
+Name: res/drawable/abc_ic_menu_overflow_material.xml
+SHA1-Digest: H+oryDIlO/Hdn8acPhGdk68WCFo=
+
+Name: kotlin/sequences/DistinctIterator.kotlin_metadata
+SHA1-Digest: MMOH3h+LBkGRhN+42/Slc4Ol5dY=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: rBi3K1tEN6jx+AFVYiRunbdHRwQ=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA1-Digest: eHzHrPNAC0B/SyoBZjLyrWN3wFo=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_round.png
+SHA1-Digest: w9wnqX/Z6wAXNaKE8lkqxUhMZRU=
+
+Name: res/drawable/tooltip_frame_dark.xml
+SHA1-Digest: n6dGA7LqUiVN4tGQ+S8hxngFsbw=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: lFmm16azupytB0dhehhyta6gxbc=
+
+Name: res/layout/messenger_button_send_blue_small.xml
+SHA1-Digest: CgwJxaTSUt0W2C0jxsv6rzrkIFI=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: 3j+3IE1u1WhAXSyrAicO4ruaaAU=
+
+Name: res/drawable-mdpi-v4/design_ic_visibility.png
+SHA1-Digest: 5wIBi0qmulCNQ8nHsCJKUwPpf34=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: bbOFIF9qsdffn4byEEbQbKinDn8=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: lqY9vuhB2Y6PNyO4cqhGHU3U5oE=
+
+Name: kotlin/UByteArrayKt.kotlin_metadata
+SHA1-Digest: Dqt8PbUNE90uxdcaX/Nzqjzkheo=
+
+Name: res/drawable/abc_edit_text_material.xml
+SHA1-Digest: h4o3qPKfKl4XOG2hECw/B0z4Dj8=
+
+Name: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: lhisDaprlUhlQTH+gRzBgtywArM=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_portrait
+ .png
+SHA1-Digest: XHUFL/5jN2OylTjObZUUw5tQW+4=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_dark.p
+ ng
+SHA1-Digest: hls/sxEv118zOtZSvEBpmd4dbE8=
+
+Name: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: /IRJY+bulgZ9b7qxEdgwCvWyTp8=
+
+Name: META-INF/androidx.cursoradapter_cursoradapter.version
+SHA1-Digest: 52+fw7GKKOOmtXCrnrPrtGPTVjM=
+
+Name: META-INF/androidx.media_media.version
+SHA1-Digest: pGpf3QfP3VrqOAS4uOg60WzhoUE=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: qfvO9I4x0UCtfyxe9QDR8Aj93fU=
+
+Name: res/drawable/linkoff.png
+SHA1-Digest: 9APJKrVDINFLDHAMwSUQExdDRPU=
+
+Name: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_light.9.png
+SHA1-Digest: +n851GYSn+z96ckmYVIrMNyesj0=
+
+Name: res/drawable-v21/abc_ratingbar_material.xml
+SHA1-Digest: jWombYMmka8I1mIFsSlmLtFF9QU=
+
+Name: res/anim/abc_grow_fade_in_from_bottom.xml
+SHA1-Digest: 6nWe3lvkLJrDBEKPS4zHhFLFR+k=
+
+Name: res/drawable-hdpi-v4/design_ic_visibility_off.png
+SHA1-Digest: N4o8GcMFHgB/q5YZq4pCsdiQdS0=
+
+Name: res/drawable-mdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: /5MQ0v//mX2O1F3L1eLWNiAxBvk=
+
+Name: kotlin/contracts/ConditionalEffect.kotlin_metadata
+SHA1-Digest: Afjqd7ZlqHEddImOS1kpznPjHn8=
+
+Name: kotlin/coroutines/experimental/SafeContinuation.kotlin_metadata
+SHA1-Digest: h6a95eBvsu8OY6diCseCRmhKjrU=
+
+Name: res/color/switch_thumb_material_dark.xml
+SHA1-Digest: z8FBHhRkdNqk/vPhdG/CnSkZ640=
+
+Name: META-INF/androidx.fragment_fragment.version
+SHA1-Digest: TynU751qzkFFJ2FKDYU/ETmEnUk=
+
+Name: res/layout-v21/notification_action.xml
+SHA1-Digest: IFEVA0pLz3dmTd0u/yf7y2udkm0=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: qohFhg6cHeSRc5iV72L4bfUwcjM=
+
+Name: res/drawable-hdpi-v4/com_facebook_close.png
+SHA1-Digest: XlKXkhwSVsvgmwufx4Yf7OOHnaU=
+
+Name: res/anim/abc_tooltip_enter.xml
+SHA1-Digest: QpYxj5cyExEubbaYVHWeLKThYwI=
+
+Name: res/layout/notification_template_media_custom.xml
+SHA1-Digest: GBGqoUyZDP9NyCfvUPSKno9u8lU=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: rPKbb20RGbvShI5/3oDbpeRZyYE=
+
+Name: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: EJcEC6U7l1ByKjRFT4I+NP5SA+w=
+
+Name: kotlin/InitializedLazyImpl.kotlin_metadata
+SHA1-Digest: 0QKbs3deoaMBmgyIOVtyYLnrVIo=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: QHQgoF3m7FlwHEI02KkUv35XO4k=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics-core.properties
+SHA1-Digest: bJB7hdJwVb5mvrZnhLB0QvVykPU=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable.version
+SHA1-Digest: Hq0WBLAGOTGK3Oyao7lhGcVZeMk=
+
+Name: kotlin/NotImplementedError.kotlin_metadata
+SHA1-Digest: 0LRxXhI7bIc1xsNX5LMrdPisUSI=
+
+Name: kotlin/UIntArray.kotlin_metadata
+SHA1-Digest: cFUDGfDbpFoQG4MaGPXJZDsLJ10=
+
+Name: firebase-iid-interop.properties
+SHA1-Digest: PDqIrQTEUCd4v7ktW1Je+goPH+M=
+
+Name: res/layout/abc_action_mode_close_item_material.xml
+SHA1-Digest: qJhraEFmyrJBoWSyWjscaQIVEK8=
+
+Name: res/drawable/design_snackbar_background.xml
+SHA1-Digest: AqPbK/h2XgOMEjD4J9S51D4tSS8=
+
+Name: res/drawable-mdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: P0wooDvrgcWxD6FuObhOb0leW5c=
+
+Name: kotlin/reflect/KProperty2.kotlin_metadata
+SHA1-Digest: zhKSQtzR5fYo3Lp5HE3FhEShJ9s=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: AYI75XDJNXJcd4t4N9dhUkz5G4U=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: oXhMxqCdTU9FU0k6ZW87SKaXIv4=
+
+Name: META-INF/androidx.core_core.version
+SHA1-Digest: qzW7rmoru5/gCL3Q64uxwsvKy40=
+
+Name: kotlin/collections/AbstractSet.kotlin_metadata
+SHA1-Digest: 6d+oka8Ja2kSjFg67o5Wg94zX0Y=
+
+Name: res/layout/abc_activity_chooser_view.xml
+SHA1-Digest: +0NihEiCgQWCasGe3K6gCzFY2dg=
+
+Name: res/color/com_facebook_button_text_color.xml
+SHA1-Digest: SxfNPGrRcShKdPbVkEulUxu+/Qo=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable-animated.version
+SHA1-Digest: elI/30mordqb+uzmRYokCMmuqAk=
+
+Name: kotlin/collections/MovingSubList.kotlin_metadata
+SHA1-Digest: Zi4B9+5qOBgXkt8I79Yoa1+ZLOs=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: zE/R5xsR97x8GBTk7wQpVwZn2kA=
+
+Name: kotlin/internal/AccessibleLateinitPropertyLiteral.kotlin_metadat
+ a
+SHA1-Digest: oxvtrLcvqwfMoZs2gu7K354aRF4=
+
+Name: res/animator/mtrl_fab_transformation_sheet_expand_spec.xml
+SHA1-Digest: ObZZ22SwKc8hLBWg8jyznnY1vNQ=
+
+Name: kotlin/text/RegexOption.kotlin_metadata
+SHA1-Digest: XEDXcYLzZXKHWdBtyMc55XpWfRw=
+
+Name: res/color/mtrl_chip_background_color.xml
+SHA1-Digest: BO1usr4RlcgUQ557lu8yMHDNZ3M=
+
+Name: kotlin/SuspendKt.kotlin_metadata
+SHA1-Digest: TmtiZZPHL+RzVcX9ldAuZ3cRfQQ=
+
+Name: kotlin/sequences/ConstrainedOnceSequence.kotlin_metadata
+SHA1-Digest: BnCeZcMFHfkXVBh9au5fTrtXwRs=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: X4+TZzS423efq5GmEOofevrDLgc=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: FaUwj2ktP/Mx8BZm5lDgykR/aVk=
+
+Name: res/drawable-hdpi-v4/design_ic_visibility.png
+SHA1-Digest: WMvWtkNGATDI4f8L/tt3woMPqlY=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: 7R4VGPKeQndzgGObikCpr0zw9z8=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: hlGgjwCibYSJn0dDvquLScOoXss=
+
+Name: res/layout/design_navigation_item.xml
+SHA1-Digest: iW5LHkpzMaolFIHBWwRA3KM15eo=
+
+Name: classes.dex
+SHA1-Digest: GSTMPNBdoE9b45O7xAVaHKGYgyc=
+
+Name: kotlin/collections/MapWithDefault.kotlin_metadata
+SHA1-Digest: 1y0HK5H17yEI599Y8zaCigRCMyc=
+
+Name: res/anim/design_snackbar_in.xml
+SHA1-Digest: ScI3SJe8pnY16+ZN4whwVT27If0=
+
+Name: META-INF/android.support.design_material.version
+SHA1-Digest: SWKB2YX/u2Ap4zGREQmN17EwIl4=
+
+Name: kotlin/coroutines/intrinsics/CoroutinesIntrinsicsHKt.kotlin_meta
+ data
+SHA1-Digest: ZPvCAGqgaNaYiFQ+D7RGrc/QkvM=
+
+Name: res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: xcQ0bHWRc+R9tuxQ3wgY1a2eY0k=
+
+Name: META-INF/androidx.localbroadcastmanager_localbroadcastmanager.ve
+ rsion
+SHA1-Digest: wLuW6zDe08ZmwxIzdZ/tZuEu5Bs=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: RpYADJTJ2dsBpx0QcrQMftchtzo=
+
+Name: kotlin/ResultKt.kotlin_metadata
+SHA1-Digest: YPeoEj0n8+R3fEdHZXkG3DgPguw=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA1-Digest: PpL0tbPdatg4GDev7RpG7nqpZkY=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: OOefFpggagskOSa29mfgruzOhPQ=
+
+Name: kotlin/sequences/FilteringSequence.kotlin_metadata
+SHA1-Digest: tyLHohi0BTNZlCBG6yjl8fmnF2w=
+
+Name: res/interpolator/mtrl_fast_out_slow_in.xml
+SHA1-Digest: q7o1oMa1cFFHmierAYkd9AW/Ac0=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_normal_b
+ ackground.9.png
+SHA1-Digest: gVQdXVMS/QnKrsw0frqFWuhKuo8=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: NlyT77qkSKyg3SD/epbnFpg0QA8=
+
+Name: kotlin/text/RegexExtensionsKt.kotlin_metadata
+SHA1-Digest: dBdZTfAlar0oBABi1wmmV4t5UlA=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: Xb2ZlkxQd2zhzORbZQsYyZz+7A4=
+
+Name: res/layout/messenger_button_send_blue_round.xml
+SHA1-Digest: rT/yWEf7XqLK6CoRSBm+GijFW0A=
+
+Name: res/color/mtrl_btn_bg_color_selector.xml
+SHA1-Digest: /CBAwQZSgRb3Pna62odmO8m8l38=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9
+ .png
+SHA1-Digest: G/gUzSRUYoDbbL093jEzXnnbunU=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: ITuAj9GLxIU8m+qyHDgR794ap3w=
+
+Name: kotlin/PreconditionsKt.kotlin_metadata
+SHA1-Digest: tEH6j4V4KWXXkWryU5R9Lglgu7Y=
+
+Name: res/layout/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: 20BXIZR0RBNPkeDcnaXxjOIrENA=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: ZTWiHsQ5dSSPzVDyE9g0OllBB0Y=
+
+Name: firebase-analytics.properties
+SHA1-Digest: cE1rQhRDYnH6AhLuKww+cw781h0=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: SDtzZHfzLgRkZ6N3YB64TUFx5k8=
+
+Name: kotlin/KotlinHKt.kotlin_metadata
+SHA1-Digest: LPXP+vQeVv18p/pocy+MjMFaYeM=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: HYDPd61Ck9Ifum3cvWl+fOfD9xk=
+
+Name: resources.arsc
+SHA1-Digest: +qVCmaT/kX0zHKKXD1hpQtc5Yfo=
+
+Name: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_light.9.pn
+ g
+SHA1-Digest: +eq8dkHV5LiUl2a+GaOB2u7cTVo=
+
+Name: kotlin/collections/ULongIterator.kotlin_metadata
+SHA1-Digest: 7gfKrlnEvygCxI6y3AkajcGSefw=
+
+Name: kotlin/collections/CollectionsKt.kotlin_metadata
+SHA1-Digest: tjkC42WL/oX0g40BAsCpJ/KBgU8=
+
+Name: kotlin/RuntimeException.kotlin_metadata
+SHA1-Digest: HmHLl/PuQuA1xiF285sP+F4etUA=
+
+Name: res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: hs0J/rLgnwuKb/4gw9svczihW+E=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: o0rLAcxJ1uf5HaqOAfX0y2STqh8=
+
+Name: res/drawable-xxhdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: 4bXMku1QFYy4RChpA0fFOithCJ8=
+
+Name: kotlin/ranges/ULongRange.kotlin_metadata
+SHA1-Digest: VtlWxbTmx2C8sC6uKnakjcGmdJU=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_dark.x
+ ml
+SHA1-Digest: TniULcGaUMlKAITs/E4CktVvDZc=
+
+Name: res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: MuDk0UcFnx7gJ2ytzl7cWntOgPg=
+
+Name: kotlin/coroutines/experimental/intrinsics/CoroutinesIntrinsicsEx
+ perimentalHKt.kotlin_metadata
+SHA1-Digest: FzOYv8Grt+V+O+POfbzStOVOpt4=
+
+Name: res/color/abc_tint_spinner.xml
+SHA1-Digest: 37ifhATh78lcWaJflfVJjzIpQ8Q=
+
+Name: kotlin/reflect/KProperty.kotlin_metadata
+SHA1-Digest: bW0awy7uFOrH5UcRb3fgEZBBMRU=
+
+Name: kotlin/StandardKt.kotlin_metadata
+SHA1-Digest: 17g5cyfCQ3dWy83wgYBUjMVMQVU=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: J3SGWA4N2NBzGxZuD1OYrO+kvSg=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: aOt5cy0tzTLtgG1Nf1TMoFOoy2M=
+
+Name: res/layout/abc_screen_simple_overlay_action_mode.xml
+SHA1-Digest: 09l1trvM3J+BgjNpMqaNpzBjhFE=
+
+Name: res/drawable-mdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: FBRqb57ynX7ev7pWLmN64uzipSY=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: e3LBNjD7qx/P2ADJrhGYMpZZVrw=
+
+Name: kotlin/text/IndentKt.kotlin_metadata
+SHA1-Digest: Chrmn77lEs63PVg5fh3TgQ5+j/U=
+
+Name: res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: uloisq/JS/FK6l1uYyh76zQtVgw=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: 3Enw5tpILSKRTE47u38wsuHunBw=
+
+Name: kotlin/sequences/GeneratorSequence.kotlin_metadata
+SHA1-Digest: +W60UL5OAJFfayQT3GRTYViKC2M=
+
+Name: res/anim/abc_fade_in.xml
+SHA1-Digest: DNGqtATQLNP6uAgr+W3zud/0Mic=
+
+Name: kotlin/Result.kotlin_metadata
+SHA1-Digest: E8v9/fizokW+CDs36Q6mJ04fV2U=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: r/h/FWdsW/T/8uq+xHKyl+iJKz0=
+
+Name: res/color/abc_search_url_text.xml
+SHA1-Digest: Cq2aSMuGwfof3XDID2hBCuoE0+Y=
+
+Name: res/drawable/ic_launcher_foreground.png
+SHA1-Digest: x6/LL+Yy9GcSEhGkmzsz1IA6vMw=
+
+Name: kotlin/ranges/RangesKt.kotlin_metadata
+SHA1-Digest: 8DLkAiZsB3Etqv5+Em21EkZv24o=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: giCuh0+nyVZK2Qtgcwsq6MU/YIs=
+
+Name: kotlin/collections/MapsKt.kotlin_metadata
+SHA1-Digest: N+BALxkYYNQ3PQqxu0P/W5Xq5vU=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: z2ZvTs3LBay2f6tyIZyxmE4ha4A=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: y2YU3ldwov5yzNRtl5TmSzfsyxg=
+
+Name: res/layout/activity_license_error.xml
+SHA1-Digest: w0EI07mtS4QkF/vcUgSc2ROqXI4=
+
+Name: kotlin/experimental/BitwiseOperationsKt.kotlin_metadata
+SHA1-Digest: zKCx/Sx8QDp8Ebs0+WE/GFD52HY=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher_round.png
+SHA1-Digest: 7BA2s6sc0d1Gvva99ps0i65QYvU=
+
+Name: kotlin/random/XorWowRandom.kotlin_metadata
+SHA1-Digest: 4OVoPKSbaGC1b4vODqzavzq6RU0=
+
+Name: kotlin/ArithmeticException.kotlin_metadata
+SHA1-Digest: 3uxnE1fD0iLix0bEpBi8qlPBgzA=
+
+Name: kotlin/ExperimentalMultiplatform.kotlin_metadata
+SHA1-Digest: FXWyftHm46Q4lXOwFT3YfGIWWgw=
+
+Name: kotlin/coroutines/experimental/SequenceBuilderKt.kotlin_metadata
+SHA1-Digest: P1SZ2EcvsP/2vmQeKzXexhB+wBw=
+
+Name: play-services-tasks.properties
+SHA1-Digest: 3nCnKhtoKaDJF7i+SkLnXt8aZrw=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: mMc2vLuahJ9g89/mLStEyPQTEdM=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA1-Digest: U63/Ctq+AUtHFU5Ia4vA7Ym34KQ=
+
+Name: res/mipmap-anydpi-v26/ic_launcher_round.xml
+SHA1-Digest: Nm9/iW7Her4uCCDcJ51C5imcnvk=
+
+Name: res/drawable/abc_ratingbar_material.xml
+SHA1-Digest: sg5ShUCzZfLDVYF072QFqZq36Yk=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+SHA1-Digest: QX2CbfY+hQ+vHXHTZ0t0WZdUuYQ=
+
+Name: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: WCxduGC4/DHy03gNcIJSUEhQ28c=
+
+Name: res/layout/design_navigation_item_subheader.xml
+SHA1-Digest: n62DBHgvPd1vu1FSVVACI5WMrgA=
+
+Name: res/anim/design_bottom_sheet_slide_out.xml
+SHA1-Digest: 43DI/YDsJb2RzLOH5kMCqrTI/qk=
+
+Name: res/drawable/com_facebook_auth_dialog_cancel_background.xml
+SHA1-Digest: FlliY3mAuoNHmi1JPKX4TBi1DCw=
+
+Name: kotlin/contracts/ContractBuilder.kotlin_metadata
+SHA1-Digest: 2L4uzvpSxApDsA+uDH7ye0OSYNA=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.p
+ ng
+SHA1-Digest: HLdOzn9HPJ63eSCS8nrWc1fcnJQ=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: Tnovl3GT2HHDBF1rlU8FPMsFpFA=
+
+Name: kotlin/sequences/SequenceScope.kotlin_metadata
+SHA1-Digest: nsvbZzFHnxKZd/KVaX73cEF1fC8=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: TYOPvcznuCu+khjB1EzVRwUbjG8=
+
+Name: firebase-analytics-impl.properties
+SHA1-Digest: Lq1sGNBkbUF65BtB6oHlPQo8lzg=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: Su848yQo1YikW7QsiNSK72I0OiY=
+
+Name: res/color/mtrl_tabs_colored_ripple_color.xml
+SHA1-Digest: 4LqJeeD7j5kAlbEUJUSidm1rh/w=
+
+Name: res/drawable/ic_mtrl_chip_close_circle.xml
+SHA1-Digest: pNXfCrYdACK6ptdhmnQiJ1QHGag=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA1-Digest: eVyvLHbBmmD0iMbiNMZ7wOEl/N8=
+
+Name: kotlin/coroutines/experimental/AbstractCoroutineContextElement.k
+ otlin_metadata
+SHA1-Digest: kNpCOh6+bPDZaMXOWhe+s8KjVKY=
+
+Name: res/layout/abc_dialog_title_material.xml
+SHA1-Digest: aHIyQkYKervjoF2ChyxMqrHWG4E=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: 2aRe1yKuYczHGxZ8UU+afB1pXEM=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: LOaqUgdDJCkzcFxWg8tmL0IBRoQ=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: ayEN/y2/KZk92Zl774asitbOxNY=
+
+Name: kotlin/ConcurrentModificationException.kotlin_metadata
+SHA1-Digest: 12hxBQ4hYyv5qZtOoV5adojFx64=
+
+Name: res/color-v23/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: +93RWYapsrB1XQMvMwQS/KpHq/g=
+
+Name: res/drawable/com_facebook_button_like_background.xml
+SHA1-Digest: 94efCeNnOMX5aGE+GVK/jO2ryYM=
+
+Name: res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: 1GQ+HEV4numn/UW58zKSbGfrIK4=
+
+Name: res/layout/activity_controller.xml
+SHA1-Digest: cKlTMjZ/Y4mfU6UyxXTNBomkUWQ=
+
+Name: kotlin/collections/ArrayAsCollection.kotlin_metadata
+SHA1-Digest: M0X8tYzIqRpaQtsotTQuNstSfow=
+
+Name: kotlin/UInt.kotlin_metadata
+SHA1-Digest: FUky4BviA2oyfkPAyT/1SLx8orI=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: AsX1OVAMU4TJHCSEayvzYU1lq3o=
+
+Name: res/layout/settings_dialog.xml
+SHA1-Digest: r20d5upE+9mzi6TBGfUI7UwzDXA=
+
+Name: META-INF/androidx.legacy_legacy-support-core-utils.version
+SHA1-Digest: 4ZsGLz3iepmiYLfcQVIkoR0gpQU=
+
+Name: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000
+ .png
+SHA1-Digest: kDDYFR6DF9HE+LoyCQ6rLMb1Vr4=
+
+Name: res/layout/browser_actions_context_menu_page.xml
+SHA1-Digest: 8FBJ3RzfQ4ru5UklCNtVinX+DwY=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: QEMXYzBvlcI5Gx/2mq/AZZDHmpA=
+
+Name: kotlin/sequences/SequencesKt.kotlin_metadata
+SHA1-Digest: 0IJJQvQW9BKxM02dYJENf0AEimc=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_normal
+ _background.9.png
+SHA1-Digest: G1yE2DizvaB2FKPcAtrPlytqvQg=
+
+Name: res/drawable-hdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: z5rmTEqRHuMsX24l4sP3B88dR3Q=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: gfOl0+O1NTgnkipH5aRDByqjjto=
+
+Name: kotlin/collections/SetsKt.kotlin_metadata
+SHA1-Digest: skLN0l0uR5eOAYvLC3STtELG14Y=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: XtffKegXktC8WRHXZ9OqKfrgGpk=
+
+Name: res/drawable-hdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: tsUIg9nBVTG92BH1BobUqlIquIs=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA1-Digest: Xzh8OnuVvPyYqksjTyE0Y4s7prw=
+
+Name: kotlin/collections/CollectionsHKt.kotlin_metadata
+SHA1-Digest: 8FUe7ZJOBkQVbq6q7QgI5wvuqLs=
+
+Name: res/color-v23/abc_tint_spinner.xml
+SHA1-Digest: lBxmaWQ4oUewC+PyeyRlQiuoW/Q=
+
+Name: kotlin/collections/LinkedHashSet.kotlin_metadata
+SHA1-Digest: mfX1GKcNpAVvHvAahRfLFYseUcA=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal
+ _background.9.png
+SHA1-Digest: fnmO9O1ryKUx+RGX5YHa3iGHNZc=
+
+Name: res/drawable-v21/$avd_show_password__2.xml
+SHA1-Digest: t7w1PaF3sqquvUD6O2yGdytI0qM=
+
+Name: res/color/abc_background_cache_hint_selector_material_dark.xml
+SHA1-Digest: 8MBviiH/Nm2hSxOgO/NrHMoEAUU=
+
+Name: kotlin/contracts/Effect.kotlin_metadata
+SHA1-Digest: 11OzpOuvkuc745C0YeOua4sSzGk=
+
+Name: res/drawable-mdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: Vnpfy5LiR9FKEbJbfhhwJLfeeVc=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: AkbIo7N/y4oNm7eUJCKzP6fxrhs=
+
+Name: kotlin/collections/ArrayList.kotlin_metadata
+SHA1-Digest: fYS0hNjd+wQRfbN6ErgARxI9pl4=
+
+Name: res/layout/abc_search_view.xml
+SHA1-Digest: B3mCfVU/Ke8qZASeg43mBKfdgug=
+
+Name: fabric/com.crashlytics.sdk.android.answers.properties
+SHA1-Digest: 2KMRn8jNx4e/TpInNNQkHuyd29Q=
+
+Name: kotlin/ranges/ULongProgression.kotlin_metadata
+SHA1-Digest: ASNH9xCrBt2nuRRpn8oDNGTNIqc=
+
+Name: kotlin/collections/ReversedList.kotlin_metadata
+SHA1-Digest: 3QNIEAD9x1dORcP87B64HdStTz0=
+
+Name: kotlin/random/RandomKt.kotlin_metadata
+SHA1-Digest: Cb0M7Od2HsfqRTt3QbtBTlRHkIg=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: am9o4CCMkLbqK7tqn2d7aY98YtM=
+
+Name: res/drawable-mdpi-v4/design_ic_visibility_off.png
+SHA1-Digest: ufMox4IxDRQKetU0GQ6BMHhc8gs=
+
+Name: META-INF/kotlin-stdlib-common.kotlin_module
+SHA1-Digest: Pvwc0gvBhjwnvBuqJgyQyvx+h3M=
+
+Name: res/drawable-mdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: P6pkdlBdYwwjB1aXRr54xrdvpGo=
+
+Name: fabric/com.crashlytics.sdk.android.beta.properties
+SHA1-Digest: SpPhcpDzWovEzq6WYEp9kloJ3Ok=
+
+Name: res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: ExFQGoZ+jrIdV6vzKhaIUqgnOhQ=
+
+Name: kotlin/contracts/ReturnsNotNull.kotlin_metadata
+SHA1-Digest: VjleFRyC6Bvs5eUfhyD+vEtmJ9s=
+
+Name: kotlin/collections/HashSet.kotlin_metadata
+SHA1-Digest: BieqstmHmV/txItzGq4dP3JWe/Q=
+
+Name: kotlin/collections/UByteIterator.kotlin_metadata
+SHA1-Digest: seWzs+PBlgVhaWRsjwgMTG2yAtk=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: VLNXFzqJn8hvw7NJ233yGma3RqA=
+
+Name: res/drawable/abc_ic_go_search_api_material.xml
+SHA1-Digest: 6cBuL0mW5kiCZplteO+Ef7Iw8r0=
+
+Name: kotlin/sequences/EmptySequence.kotlin_metadata
+SHA1-Digest: W2WMIYLX09bCNuaZlAO6uZ1dsKA=
+
+Name: res/anim/design_bottom_sheet_slide_in.xml
+SHA1-Digest: n0NJO4H9bewg2QIPh82AQN/3ltM=
+
+Name: kotlin/ranges/ComparableRange.kotlin_metadata
+SHA1-Digest: 07TiWWaRgsHzRFwLrWHwhkzXEy4=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: HgH+EY9WJEVfAXnClDsismo2FSs=
+
+Name: META-INF/androidx.transition_transition.version
+SHA1-Digest: VobfAkhCrxx7H/D0PySkajRmBrs=
+
+Name: kotlin/TuplesKt.kotlin_metadata
+SHA1-Digest: GgB0Q5Wr58K9YnZY/lq2BNfJ8kw=
+
+Name: res/interpolator-v21/mtrl_fast_out_slow_in.xml
+SHA1-Digest: HMWELomGdVM/PdnL9MrWY6+0G/g=
+
+Name: res/drawable-xxhdpi-v4/design_ic_visibility_off.png
+SHA1-Digest: GmkHmVXqxhmNn7tqL5pRntoB1UA=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.
+ png
+SHA1-Digest: lXmJvhcfgZK609euxdbTpg/RQZU=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: PrxuVX+pX27bug9V+/iaLvBtH/g=
+
+Name: res/drawable/common_google_signin_btn_icon_disabled.xml
+SHA1-Digest: pcosU++YrIHi2CI02PO0h7qnk3g=
+
+Name: kotlin/coroutines/AbstractCoroutineContextElement.kotlin_metadat
+ a
+SHA1-Digest: e5If/P551FlBaqEtMaISgs7cfEA=
+
+Name: kotlin/io/Serializable.kotlin_metadata
+SHA1-Digest: siAS3ZP1NKcYzN7FhGLr9dA7uFc=
+
+Name: res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: yng2P++8LIiZELVyqgUTLwxN2vs=
+
+Name: META-INF/androidx.print_print.version
+SHA1-Digest: U1duTbm/CadP1xfBHfRRB+Eul/Y=
+
+Name: res/color/mtrl_bottom_nav_colored_item_tint.xml
+SHA1-Digest: Vr53cFNCR+ZPP8xHp2NMhY473uc=
+
+Name: firebase-iid.properties
+SHA1-Digest: ZfudEoFhSYoaTUmtkS66xjjyamo=
+
+Name: kotlin/reflect/KProperty1.kotlin_metadata
+SHA1-Digest: wtujdsrxsVkfU68Fsauz26fAYRI=
+
+Name: res/layout/design_layout_snackbar_include.xml
+SHA1-Digest: bmIPggR5DwxDhSQx3qGaBRYcPH0=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: d4vgddzsyizuUaFKPS8KV2adOac=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: vAA2dwyP8w4NMFNbZTC7wRlyPXg=
+
+Name: kotlin/ULongArray.kotlin_metadata
+SHA1-Digest: KEogR/7zxByIfogQD5xOKBvEFZs=
+
+Name: kotlin/UninitializedPropertyAccessException.kotlin_metadata
+SHA1-Digest: oeBMafwOhy0xE0PuSC8i2jQzYF4=
+
+Name: kotlin/coroutines/experimental/RestrictsSuspension.kotlin_metada
+ ta
+SHA1-Digest: 1S5HBHILbw9sYhOJAsjvpAeIUkk=
+
+Name: kotlin/sequences/TransformingIndexedSequence.kotlin_metadata
+SHA1-Digest: 0+MzXVMDmtJzjBoCSV3+UYXnSKk=
+
+Name: res/layout/abc_expanded_menu_layout.xml
+SHA1-Digest: 6z98i/wnDa+Hl+ekOXsnXi+c/lA=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal_
+ background.9.png
+SHA1-Digest: 0VaCUtapU8hyHENK7t7seIviee8=
+
+Name: res/interpolator-v21/mtrl_linear_out_slow_in.xml
+SHA1-Digest: GbnYa+Vw6iyeWGllaXbtf3mJkUM=
+
+Name: META-INF/androidx.documentfile_documentfile.version
+SHA1-Digest: fg9F24pvtMEcEkkm7xqpxkHESyw=
+
+Name: kotlin/coroutines/ContinuationKt.kotlin_metadata
+SHA1-Digest: 90eZNGdrLycPTKu3A5y63NFtdnU=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: t2RQmKaUdWtEwi9KDOt1RtjO/8Y=
+
+Name: kotlin/ranges/ClosedFloatingPointRange.kotlin_metadata
+SHA1-Digest: Hv+zn3jxOLsCwr72rjDZBmvwfqQ=
+
+Name: res/layout/browser_actions_context_menu_row.xml
+SHA1-Digest: tebiLglf0mRNVNaGp79o/FZGyaE=
+
+Name: res/layout/abc_screen_toolbar.xml
+SHA1-Digest: cFwXi8HcNu4UfjyPPF6vTj6IuBM=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.p
+ ng
+SHA1-Digest: WG5JL4ODWrJ/T2pG57X+4BLqZHg=
+
+Name: res/drawable/abc_btn_borderless_material.xml
+SHA1-Digest: e8VUQ2+u4x/JQ65Z5w/pfxjvs1k=
+
+Name: res/color-v23/abc_color_highlight_material.xml
+SHA1-Digest: U6uUg1OMB2G60n3g7bv4yE5NiJM=
+
+Name: res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: bxuVxel7I0O1oiPfkBQG73fOOm8=
+
+Name: res/layout/mtrl_layout_snackbar.xml
+SHA1-Digest: Yko6USDrSgM9AoECB/8386n2VLA=
+
+Name: kotlin/contracts/SimpleEffect.kotlin_metadata
+SHA1-Digest: jQ3Zk3e86Etfz4aa4aolHUHpVVA=
+
+Name: kotlin/collections/IterablesKt.kotlin_metadata
+SHA1-Digest: WTK/j2qRT/YWg248b8qyojiLsM8=
+
+Name: res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: 2iTW6Q+N7MSpFwmb6gOvt2Ch6tI=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: nVCGjfbdlySI7cdfY3ZmaFeylvI=
+
+Name: res/drawable/abc_tab_indicator_material.xml
+SHA1-Digest: vUaxEphE4+DCPYHmEIfbyfCeILY=
+
+Name: kotlin/ULong.kotlin_metadata
+SHA1-Digest: nazrK9b6zNbpksTjfVx3yaQ1Y/A=
+
+Name: kotlin/collections/GroupingKt.kotlin_metadata
+SHA1-Digest: giavBO1iSI0v1wc1P/PYTDHUwBs=
+
+Name: META-INF/androidx.recyclerview_recyclerview.version
+SHA1-Digest: 0P8VkiLdl7ZUOQVwatClOmmF+tc=
+
+Name: res/drawable/navigation_empty_icon.xml
+SHA1-Digest: 84tsg5QaHR+epmEjjTt6KTwpK/c=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: uEqQdj8O/DgiXxPIGMvGrKY7dTE=
+
+Name: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_light.9.p
+ ng
+SHA1-Digest: 3esfrxbQTzEVo+VSpCqfqWijHJs=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA1-Digest: g872t3YsBunDz7Lx2i286Q4GJA0=
+
+Name: kotlin/UShortKt.kotlin_metadata
+SHA1-Digest: h9MVztpUqk4Cg1WIvo5DwWNokQk=
+
+Name: kotlin/IllegalStateException.kotlin_metadata
+SHA1-Digest: D2EUM9USpGa5fPwMsL5Ti8qTqes=
+
+Name: kotlin/coroutines/SafeContinuation.kotlin_metadata
+SHA1-Digest: RyALY3Y0jsGjPUKcHLdugywQRDg=
+
+Name: res/color/mtrl_tabs_icon_color_selector.xml
+SHA1-Digest: KDul3cMeoeo6UoMILgojm5LrGO4=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA1-Digest: jAcaZbS5RhM10GVuQPNH7YdvgoQ=
+
+Name: kotlin/internal/Exact.kotlin_metadata
+SHA1-Digest: fF+PQx/oINCm/BFJI2cSlTCT76M=
+
+Name: res/color/com_facebook_send_button_text_color.xml
+SHA1-Digest: b55CoLNb8oNGP69uC9tbPJlWBUs=
+
+Name: res/layout/abc_activity_chooser_view_list_item.xml
+SHA1-Digest: jpU93hoPOP492h+Cyoqt36wrAtM=
+
+Name: res/drawable/abc_vector_test.xml
+SHA1-Digest: rilHkOIYCEEKkq39+hdBK7RQQyM=
+
+Name: kotlin/UIntArrayKt.kotlin_metadata
+SHA1-Digest: K0lnVdl2Yypl2cOyXivqfV5BStI=
+
+Name: res/color/abc_tint_edittext.xml
+SHA1-Digest: MXSjrWAEGI1/kWp/AYWF6GOeETg=
+
+Name: res/layout/activity_license_default.xml
+SHA1-Digest: u4yRkUJxe4xe+6Numlyso8ThQ7E=
+
+Name: res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: svxeeC6DAEZSFff6gLEvfBKxdOI=
+
+Name: res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: FIm3sVpLJf34SkU3SQ/694URh1w=
+
+Name: res/layout/abc_action_bar_title_item.xml
+SHA1-Digest: yna/erUSKbmBZ4TknuTLugGsDqU=
+
+Name: res/drawable-v21/$avd_hide_password__0.xml
+SHA1-Digest: +pBZ8VccQmWDdWZyt45H7/sP/Wo=
+
+Name: res/drawable/abc_btn_check_material.xml
+SHA1-Digest: ENVDUBT6d7XAZTH13pUtQHwX4zY=
+
+Name: kotlin/properties/ReadWriteProperty.kotlin_metadata
+SHA1-Digest: BAKl/WXfGAXhnTc0lpE3DBmsld4=
+
+Name: kotlin/UShortArrayKt.kotlin_metadata
+SHA1-Digest: LkojxHmzgzcdTCJEzBIILk99REc=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: 50lQ01X/2aI5rh53asY/AX4Fkhw=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: je+36x1Dzaic4ajfPsRCU+apd1k=
+
+Name: kotlin/NullPointerException.kotlin_metadata
+SHA1-Digest: Wo7EGoCWFM/xEcYGoCsBBYfed60=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_light.
+ png
+SHA1-Digest: 2b569qNA57PDGkhu69kk13MSEc4=
+
+Name: res/drawable/abc_btn_radio_material.xml
+SHA1-Digest: 2bJumEv/1rfQXuXxxowIkWAooY0=
+
+Name: res/layout/notification_template_big_media.xml
+SHA1-Digest: w7+Q6/rypl76mkZAIERqI/3uaqQ=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: nqxFTHIyt1k31oTQzMBPMAnZrEM=
+
+Name: res/drawable-xxhdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: 2lRuxodMxnuWn+IclaJShuAV5+Y=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png
+SHA1-Digest: nVnjxbiRoBHgEwmSz7Vos2jOCt0=
+
+Name: kotlin/coroutines/experimental/SequenceBuilderIterator.kotlin_me
+ tadata
+SHA1-Digest: W8kVeIrfKaORFBCti9lhFiZR/5Q=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: EA+PzwhZi64Wvavf0yy3pxPWU84=
+
+Name: res/drawable/common_google_signin_btn_icon_light_focused.xml
+SHA1-Digest: RO3b6AHtC6pUmDiBC7IaJEsMDMI=
+
+Name: kotlin/NumberFormatException.kotlin_metadata
+SHA1-Digest: rP2zGJbkRYqcGYotGDfTQWLxXSE=
+
+Name: res/drawable/abc_cab_background_internal_bg.xml
+SHA1-Digest: NNqHldL/+iojgzs0WKkdAl9t2F4=
+
+Name: res/drawable/messenger_button_blue_bg_round.xml
+SHA1-Digest: iwBnLL8KLwuo/A0XVfjDisENMUk=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA1-Digest: xSdYp3oXjnWupO6j1aofrN/GBNM=
+
+Name: play-services-measurement-api.properties
+SHA1-Digest: dzBAC/HIllGyn+qcDChVd0Dj53o=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: sZI/MrQgBXh2aJFcQWzZXWRcBz0=
+
+Name: res/drawable/common_google_signin_btn_text_dark_normal.xml
+SHA1-Digest: SXeEzku6lEnxvJQEnVOPvyvVLYg=
+
+Name: res/drawable-v21/design_bottom_navigation_item_background.xml
+SHA1-Digest: UghscyGccpycK6p8hSsYN6jKlMU=
+
+Name: res/interpolator/mtrl_linear_out_slow_in.xml
+SHA1-Digest: kXs/iGFYbeEO7L++nOKszl2RZoA=
+
+Name: res/drawable/messenger_button_white_bg_selector.xml
+SHA1-Digest: 1BfWpo2HvPQM8m58lWPzwNfR5s0=
+
+Name: res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: 9Y7NVK9UJgQwIXP0PsuMx5ubkR4=
+
+Name: res/drawable/abc_seekbar_track_material.xml
+SHA1-Digest: 51dqL2y5Zv0aY430cPRejJc+X5c=
+
+Name: kotlin/UnsignedUtilsKt.kotlin_metadata
+SHA1-Digest: fX7Ti/tp0QXycqGUj/GHlHdn//Y=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_norma
+ l_background.9.png
+SHA1-Digest: GLjJO1DvWULvIbbqwBnj23NtXlg=
+
+Name: res/drawable-v21/design_password_eye.xml
+SHA1-Digest: 43goX7pz+LkMqBKMgGBD2R9Gsxw=
+
+Name: res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: SgRnMfW9H0hPLqo0E0Kg6ZBNOMI=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: RT5SHZxO8jR3cgSzvKqbmSM4LGU=
+
+Name: kotlin/reflect/KMutableProperty0.kotlin_metadata
+SHA1-Digest: dHJAO15HbrPpnmvbFLbSFvlG5bs=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: NkGn3MY3A/Yx2Qxakvf3O4SMeYc=
+
+Name: kotlin/jvm/JvmSuppressWildcards.kotlin_metadata
+SHA1-Digest: wcsGKUl9xvThv79vzSHwOEgzpTI=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: WYHzqaIFGhxi7pUghVL542WmTfs=
+
+Name: res/layout/select_dialog_item_material.xml
+SHA1-Digest: KizNOx3/wCIm9MMaBSxbZ8KGhTI=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: x+Boa0yvhikp6dlPQH9/d26D60I=
+
+Name: res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9
+ .png
+SHA1-Digest: mi7ikSLuxKV848F4iEFfCZqc1kU=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA1-Digest: 5ExYCZuJob5zkB8nlK1+w0dou50=
+
+Name: res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: h8xv8FRtF8IoxHfz1h3F0O+qv7Y=
+
+Name: kotlin/collections/AbstractMap.kotlin_metadata
+SHA1-Digest: Lefze1HGXko+Tqh2WKBOdyZqhO4=
+
+Name: res/drawable-watch-v20/abc_dialog_material_background.xml
+SHA1-Digest: fs3RlRFZ5TTucRxnziRCF1mvEg0=
+
+Name: res/mipmap-ldpi-v4/ic_launcher.png
+SHA1-Digest: 7t0MKWX6EcwugKPLQZpuCvQKeCc=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: DcQFcYeUqnFC5uRL42gDM1H+BB0=
+
+Name: META-INF/androidx.asynclayoutinflater_asynclayoutinflater.versio
+ n
+SHA1-Digest: e5V6zMgii5AUXXUSL9CbdVCfwKg=
+
+Name: res/layout/design_navigation_menu.xml
+SHA1-Digest: 7StoZyR2xJRel8ePQ57ehRS/ras=
+
+Name: res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: IwDVeTuY2Dqj6ZB2xCCjLhfe7mg=
+
+Name: res/color/abc_secondary_text_material_light.xml
+SHA1-Digest: cZQGtqUMNuePqnmsAHzgYl3ClpI=
+
+Name: res/color/switch_thumb_material_light.xml
+SHA1-Digest: CkI2iqM3zjiOP8cfIFEFAVY9Us0=
+
+Name: res/drawable-xhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: N4LEUCzfFZSOEU0TXkkA4A6Az6o=
+
+Name: res/anim/abc_slide_out_top.xml
+SHA1-Digest: yU8yrhELMEhED6qJ58b9Szbgjd0=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA1-Digest: e1tut2kK2rB7RpspgrtY2fhXIus=
+
+Name: res/layout/abc_screen_simple.xml
+SHA1-Digest: X1/uT5pwUr2b+pe2GRbNbniwTc8=
+
+Name: res/layout/notification_action_tombstone.xml
+SHA1-Digest: Hsmu9xV1LOSME7zKFEzHwRZNCak=
+
+Name: kotlin/collections/AbstractMutableSet.kotlin_metadata
+SHA1-Digest: EadS81nIaVma/cLE4a+FXB79FrQ=
+
+Name: res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: AvadCqWlxY7oJKfGhDFn/V3uVfw=
+
+Name: res/drawable/ic_mtrl_chip_checked_circle.xml
+SHA1-Digest: m7p5e94HMu/kbSRFSzq9lUOzDwU=
+
+Name: res/color-v23/abc_tint_seek_thumb.xml
+SHA1-Digest: Oe8ODEe4wcZdZz/JueL8+qA4a2c=
+
+Name: kotlin/ranges/ClosedDoubleRange.kotlin_metadata
+SHA1-Digest: GTJQnUoz9aMmQGQtG6P0smI+b9w=
+
+Name: kotlin/internal/NoInfer.kotlin_metadata
+SHA1-Digest: bmIHIArScveoOMLiLMQxD5jOlGU=
+
+Name: res/color-v23/abc_tint_edittext.xml
+SHA1-Digest: 9poNE7bmrT+WrziotiaTAtKZ8kI=
+
+Name: res/drawable/abc_switch_thumb_material.xml
+SHA1-Digest: TNtxQrV3i+j36FHXK5+uvosJLig=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: GNOyZTnehyOpd+QWJ5yYr7Jy0og=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: jC8lauOiXohxel6rs/RLZz9Ffso=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: NMyg1BB4Pz2cvQ21qDTnVO4XKPg=
+
+Name: res/layout/connection_list_item.xml
+SHA1-Digest: /6I40fQd+DLrf+2e8p4TY9Mq2T8=
+
+Name: kotlin/reflect/KCallable.kotlin_metadata
+SHA1-Digest: 4eFVlJ6xHTbbSpZNBfUKXjQnMKI=
+
+Name: res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: iw5pKwcqPnAN4tMkq40FTN1cl9Y=
+
+Name: res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: T/NGLGeuBPjzdvhWnFbSzQe663U=
+
+Name: res/layout-sw600dp-v13/mtrl_layout_snackbar.xml
+SHA1-Digest: BKq/8AH5zYZns822B6BOC6X4GAA=
+
+Name: res/color/design_error.xml
+SHA1-Digest: QtB8lRQD3Bla+JiimK2wbpiDqWs=
+
+Name: res/layout/design_layout_tab_text.xml
+SHA1-Digest: GXs4s1PL4GGJY62MAdCzyMPgJVk=
+
+Name: kotlin/collections/RandomAccess.kotlin_metadata
+SHA1-Digest: YTkSWHWx1+Ax1XcN1JuX4YB8mXw=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: qRCYZUzk2ijqbaq6h2ixzc8HbFg=
+
+Name: res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: L4kldLqb9NR6DgoipZDWi2jQHbs=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: ooDf4aCwXRgAwl7wkOESmoAbzZ0=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: UcEHcms2r2N9yOnGvBk/CGupFMw=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.pn
+ g
+SHA1-Digest: bDMbbJYPGOi2TL2IV5DtF0KzHbM=
+
+Name: kotlin/math/MathHKt.kotlin_metadata
+SHA1-Digest: mnvob/I1ZdWzfrSsFp/fO7Lq8uo=
+
+Name: res/drawable/com_facebook_auth_dialog_header_background.xml
+SHA1-Digest: ZEqXMB6/QYTiBcPT8PkrbAMT6pg=
+
+Name: kotlin/collections/UIntIterator.kotlin_metadata
+SHA1-Digest: rnwrHutp02xLWfAdE7a7wpAcO6M=
+
+Name: res/drawable-v21/$avd_show_password__0.xml
+SHA1-Digest: 8aO58e7m+8zVgsHg3rl4v69Tgos=
+
+Name: res/drawable-xhdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: nO5hKHCLJ5e7B0kAJsHaoDW4g6w=
+
+Name: kotlin/comparisons/ReversedComparator.kotlin_metadata
+SHA1-Digest: AaorTurz+OigKlPjYgFRuBTXYaM=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: /qTnweOfRMZPcyM1eqEsdwUZTD4=
+
+Name: res/layout/design_navigation_menu_item.xml
+SHA1-Digest: bQuGrsEjv5AmJhuibvpI9jccWAo=
+
+Name: res/layout/abc_action_menu_item_layout.xml
+SHA1-Digest: X047ukOynUqZAQnt4aDexoRTt28=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: oxwuNyuav8asA6Si2HD1JNJCJZc=
+
+Name: kotlin/collections/EmptyMap.kotlin_metadata
+SHA1-Digest: YrTcWPOfMnjB6HrgOUpkdWT4OCQ=
+
+Name: res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: cC8LhJBCjD2FEzumUyFT7CZoqAo=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: CRhwVtGYd389loa/5bXNSaSFG9U=
+
+Name: kotlin/internal/DynamicExtension.kotlin_metadata
+SHA1-Digest: cwqqKUWIe60Z26YsCDsGYe3eywk=
+
+Name: res/layout-v22/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: 935+GaFptmDdksyptqP+ZZkSiFI=
+
+Name: res/animator/design_fab_show_motion_spec.xml
+SHA1-Digest: ScffS5gkp6r0oClUUzrL/mUZ/40=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: B2HfhtZm7f+8V429AdZbU7mrLo8=
+
+Name: res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: Ygg4xpx6mqpH4auM/FyDz19gyHc=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: vK8qEx+zPuCHitVVR+eyI1+y5S8=
+
+Name: kotlin/coroutines/experimental/ContinuationInterceptor.kotlin_me
+ tadata
+SHA1-Digest: 1CPxgCPPMrUF8AAcXjCpwIhaqkM=
+
+Name: kotlin/jvm/JvmMultifileClass.kotlin_metadata
+SHA1-Digest: iC3hrWTFt+AwHElJ5k2tmugWZbM=
+
+Name: res/drawable/abc_seekbar_thumb_material.xml
+SHA1-Digest: TzSL2AUXWvGJGdEIewrVG1Mm+Wc=
+
+Name: res/anim/abc_fade_out.xml
+SHA1-Digest: FL+9iFgDMrXmspi/UdJ4H97FNMM=
+
+Name: kotlin/properties/ReadOnlyProperty.kotlin_metadata
+SHA1-Digest: aZFjglOFJNCsQ+Wf8Hx4fgapJUE=
+
+Name: res/color/abc_background_cache_hint_selector_material_light.xml
+SHA1-Digest: RjfltxUAyikUDfeCzHSY5I28uxE=
+
+Name: kotlin/reflect/KMutableProperty1.kotlin_metadata
+SHA1-Digest: 1XYe0iT6Udr3xX+w34RGm39GE40=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: iuBU+dvN1PvZNfhVx+viSlB9A8A=
+
+Name: kotlin/collections/MapWithDefaultImpl.kotlin_metadata
+SHA1-Digest: E/AsLK13YasH5Fp4BNLHnTEochU=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: Zz576/IwyDMWHIPLyN8kEOsTNRw=
+
+Name: kotlin/OptionalExpectation.kotlin_metadata
+SHA1-Digest: 8RZelH4ArSIPB4xs1tf2CxC4Cgk=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: KU5BEai+yKGXvI7Yk2+h3Ehn27Y=
+
+Name: res/drawable/mtrl_tabs_default_indicator.xml
+SHA1-Digest: rSXowDLh3DQiR5ZH4rXiR1BeMLQ=
+
+Name: res/mipmap-ldpi-v4/ic_launcher_round.png
+SHA1-Digest: LWabwsSQssYof3QPbEAa0Fl0E5E=
+
+Name: kotlin/Pair.kotlin_metadata
+SHA1-Digest: AZHuOQb7PfVX6TdQurDoAH/RAZY=
+
+Name: kotlin/coroutines/intrinsics/CoroutineSingletons.kotlin_metadata
+SHA1-Digest: 91xU5WvtKgHA17/Lo8fHEz9CVmE=
+
+Name: res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: foaYeJUTZcU9PZLcPohXCQleyME=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics.properties
+SHA1-Digest: +PGh7mo69IDr4qnaZDBuFxACrGw=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: q+THlZRegiuTKSc1GKahwPTWfcs=
+
+Name: kotlin/coroutines/CoroutineContext.kotlin_metadata
+SHA1-Digest: NevQtTiRci2CtFqMymqolR9RzaA=
+
+Name: res/drawable-v21/abc_edit_text_material.xml
+SHA1-Digest: 84eFrdvz5JM+yyJsBgi5ItUNGeo=
+
+Name: res/layout/mtrl_layout_snackbar_include.xml
+SHA1-Digest: oQSjCPlUTMDMuxyENbHGq2pSB9g=
+
+Name: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005
+ .png
+SHA1-Digest: 9/ja4p7gV3WAARIMhFbnuIbd/6g=
+
+Name: kotlin/reflect/KProperty0.kotlin_metadata
+SHA1-Digest: k1N7aTmPgzqcd0hEBxJCVJuJJYM=
+
+Name: res/layout-v21/abc_screen_toolbar.xml
+SHA1-Digest: OmNin51AQDW/BaPwR6kQg0jqojM=
+
+Name: kotlin/Exception.kotlin_metadata
+SHA1-Digest: q1lzbuEGFBXqQvw7ZgEYOg3UNz8=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: X2p2Js0BeH9hImJ9cBhn9coyLb8=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: W+8o9yp7mAvcjnwv3GtaSSnl2c4=
+
+Name: res/layout-watch-v20/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: apupk3xHcXvEQIqk5Rw6kkLfnhk=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: fnkne9XWnuqM1yhMI+5Xc4n/ET8=
+
+Name: kotlin/ranges/UIntProgression.kotlin_metadata
+SHA1-Digest: 2NwOPZGUJUVrdBdvLorJQbeeZzQ=
+
+Name: res/anim/design_snackbar_out.xml
+SHA1-Digest: SB9IYc9WsQlfxEFyid//lRGitpA=
+
+Name: META-INF/androidx.drawerlayout_drawerlayout.version
+SHA1-Digest: bWeoZCU9ATEAfis5P+TKeyLQFwM=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_background.9.pn
+ g
+SHA1-Digest: gKcj29Em5Qjtgu6vAKF3JxXXHP4=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: x902XiMoneAAmor81DbeuuMoYo8=
+
+Name: res/drawable-v21/$avd_show_password__1.xml
+SHA1-Digest: guymvGWZOw6+6UJvRwWtW8qGyfQ=
+
+Name: kotlin/sequences/SequenceBuilderKt.kotlin_metadata
+SHA1-Digest: tPF1jCv0+Rv3dWRJEeezLV55OCI=
+
+Name: res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: AkjS2q+BKkUp3jddd03NfU89lFc=
+
+Name: META-INF/androidx.interpolator_interpolator.version
+SHA1-Digest: N1oXzTddmYqikyO12TzdUpHmrRc=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9
+ .png
+SHA1-Digest: 6oBv/vh06ILe3ofy7HVQomZI0eM=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: hFfrmpffeUhFY9P1rmOGIFG2AzQ=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: xtSRUA6yPL0pgx6e3nVwE/7dLxw=
+
+Name: kotlin/coroutines/EmptyCoroutineContext.kotlin_metadata
+SHA1-Digest: Af2hXZmEDWMYrq/RzZnbJrnfPxQ=
+
+Name: kotlin/text/StringNumberConversionsKt.kotlin_metadata
+SHA1-Digest: f3HXfsB9LaggNOkc2MFeWU+HYFE=
+
+Name: kotlin/text/StringsKt.kotlin_metadata
+SHA1-Digest: wZpr8bhkv2RPe1nkzBSeVsxngp4=
+
+Name: res/drawable-v21/abc_action_bar_item_background_material.xml
+SHA1-Digest: XAaplDFYjiFhNH1pNWE1wwGVlQM=
+
+Name: kotlin/IndexOutOfBoundsException.kotlin_metadata
+SHA1-Digest: N7Yl3HMiE1UMQ5HhC4ODz+swUSc=
+
+Name: kotlin/text/Appendable.kotlin_metadata
+SHA1-Digest: EuulpREGtKYnHGqcAFb0TOImJ/Y=
+
+Name: kotlin/random/Random.kotlin_metadata
+SHA1-Digest: Jt9IDkS6lYNSYXxy7cN7hvHDOLY=
+
+Name: res/drawable-xxhdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: MVD4CdmOqJNUvpTIKqDZ1Vgd5pg=
+
+Name: res/anim/abc_shrink_fade_out_from_bottom.xml
+SHA1-Digest: crhMKz1ZCPaunJoor/ESNYZevXU=
+
+Name: res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: jpiDQ6R8El2ESPQaTzjgNLAeqZM=
+
+Name: res/drawable-xhdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: zPP/eWxu3wpvAXpVDPbDK74FSy4=
+
+Name: kotlin/text/MatchGroupCollection.kotlin_metadata
+SHA1-Digest: jggq3ZK+rRah2SKy+BAYhCS4jsU=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: naSpAba7hQBYb0NYBeQN9283rag=
+
+Name: kotlin/ranges/UIntRange.kotlin_metadata
+SHA1-Digest: tOBHzjN6xQSE2vEdCopgnKsP3dc=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: Q3acMTlGj6UQhONPvMrXTfJYYHU=
+
+Name: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: IcXCw85mqlL9pa3H5H2gJG43kRQ=
+
+Name: res/drawable-xxhdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: 7vnDoqfrLtqERp/sMVEYSh4t0IM=
+
+Name: res/drawable/abc_item_background_holo_dark.xml
+SHA1-Digest: 7Ghcg7Cly9+8ZdeAouK4boUXfzc=
+
+Name: kotlin/io/IoHKt.kotlin_metadata
+SHA1-Digest: K32GbNqvH2/rGzBhwJjiHII3Yrc=
+
+Name: kotlin/sequences/MergingSequence.kotlin_metadata
+SHA1-Digest: 8B78i/O9/Q88xCHVa592drJUv1A=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_light.pn
+ g
+SHA1-Digest: yTB4UyYF4OhrBpVL7izXJHU1RQA=
+
+Name: kotlin/UNINITIALIZED_VALUE.kotlin_metadata
+SHA1-Digest: qRjoub3ydALs3UQsgye0xig6wx8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA1-Digest: tIqWI5Vy5cxlfVeJ+z20VN+z62Q=
+
+Name: res/animator/mtrl_fab_transformation_sheet_collapse_spec.xml
+SHA1-Digest: tjyDJ7PAIjYSgXOztOlYW1GDWqs=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: GqlxeUYi9nderviC+XwD6tRD5Kg=
+
+Name: kotlin/coroutines/ContinuationInterceptor.kotlin_metadata
+SHA1-Digest: S5r1pFYx1YCltRW8Djmf1AOE8Z0=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA1-Digest: KxxCYwF0FQNumSMUF+86sSeTPwQ=
+
+Name: res/layout/abc_popup_menu_header_item_layout.xml
+SHA1-Digest: 4oJaIpFWwGsLUZnw0UyWeWyQTtg=
+
+Name: firebase-common.properties
+SHA1-Digest: klDzhffOUckCMLhUDonAyh0x0aQ=
+
+Name: kotlin/jvm/JvmWildcard.kotlin_metadata
+SHA1-Digest: RDe0++bmgIVTy8LMpExanHXiveU=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA1-Digest: 859TQo3WRTKpF28od5yWGUTbTGk=
+
+Name: kotlin/jvm/Transient.kotlin_metadata
+SHA1-Digest: B0Jptlpm/eVwRBfGevp8/YibHDc=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: MLzvpE9Y+rdYlb64QvEHsWWO/j4=
+
+Name: kotlin/Lazy.kotlin_metadata
+SHA1-Digest: jPsu3Ag/t42Wq+XP5WC9WBxNeh4=
+
+Name: res/drawable/com_facebook_button_send_background.xml
+SHA1-Digest: yfh0e0eXD0MCuQXP6KP4sYI/vvg=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: IBV7VrKrf9PSHThaKrJrqMNhF/Q=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: ZXAwjCRHDKMA1FtoZL8+AhM9yvI=
+
+Name: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: KDT9FFDfiGi24kX7AGzke+vkz9c=
+
+Name: kotlin/internal/UProgressionUtilKt.kotlin_metadata
+SHA1-Digest: isFrTicxk0jkRKIRaM4VVPwhcZA=
+
+Name: kotlin/coroutines/intrinsics/IntrinsicsKt.kotlin_metadata
+SHA1-Digest: Z1i9Wpdy/oYRzxNQFNLJ7/bP4ps=
+
+Name: kotlin/contracts/CallsInPlace.kotlin_metadata
+SHA1-Digest: x23Wj66Eeh7oTJ33su5DKzCAlZc=
+
+Name: kotlin/properties/NotNullVar.kotlin_metadata
+SHA1-Digest: EJR2M9wmAao+YtSO/7YM2N/nYmY=
+
+Name: res/layout/support_simple_spinner_dropdown_item.xml
+SHA1-Digest: i6/pas9/9Q7A2STpuGKLDLxmdRo=
+
+Name: kotlin/collections/ReversedViewsKt.kotlin_metadata
+SHA1-Digest: OTY6y7eh1bYQqu7YIsBVjHD0pNw=
+
+Name: res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: D7nyGtB6fzN8jfDjlXsyEYEWuZM=
+
+Name: res/drawable/common_google_signin_btn_icon_light_normal.xml
+SHA1-Digest: J18eUySkY/Tx9tPhtgAy76J/2s8=
+
+Name: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_dark.9.pn
+ g
+SHA1-Digest: 2QqSePgV6LGOChTGdjqCqBbZ+HI=
+
+Name: res/layout/abc_select_dialog_material.xml
+SHA1-Digest: 2be/U324li71LUkQIgeHdz2h/5E=
+
+Name: res/layout/notification_template_icon_group.xml
+SHA1-Digest: vZE7WbyWOE3HfQUBbbyMIJwQlPg=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: PG2UveY5b2vs5JAAJYWAtloi10g=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: PYLJByjUYM5czVa3WTjkOdYCo/w=
+
+Name: res/color/abc_tint_btn_checkable.xml
+SHA1-Digest: iXsxSfC3LDOpPZZOxXF6RTW3dms=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA1-Digest: F7rHxS3zj5hyXlUlusI1wfj+IhQ=
+
+Name: META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version
+SHA1-Digest: vISue0XyGeEFMixEq2S9gO/P19s=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: HVQ5mcoAwIS3vnsb08IQJRn0YdI=
+
+Name: res/interpolator/mtrl_linear.xml
+SHA1-Digest: f3yCkhoN1EUdDKAf+0d50NXGhco=
+
+Name: kotlin/collections/MutableMapWithDefault.kotlin_metadata
+SHA1-Digest: sk3gdji+s9l2XYDv8kMqP7FFAXE=
+
+Name: res/color/abc_btn_colored_text_material.xml
+SHA1-Digest: VZiBTAqNL9xdtljc2DRrH8BmXJ4=
+
+Name: kotlin/Comparator.kotlin_metadata
+SHA1-Digest: 6UWDR4M8jiUccz/OH3GdLRMPAVY=
+
+Name: res/color/mtrl_btn_text_btn_ripple_color.xml
+SHA1-Digest: jrRsvlMUhBiO7nBjYZmrUrvuj+M=
+
+Name: kotlin/text/TextHKt.kotlin_metadata
+SHA1-Digest: jPtoygprf2cyWM9V96icghoGfb4=
+
+Name: kotlin/collections/HashMap.kotlin_metadata
+SHA1-Digest: RNjL5bPMMpPpM1ejBnFmfFbTbQ0=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: KzIuknZAyLH6woubBE32LAuZqFM=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: Bl1RZcmxhJGiAtWoosm8BomXByQ=
+
+Name: kotlin/sequences/TakeSequence.kotlin_metadata
+SHA1-Digest: qICQkyXSjs7Bdtsl5TKoM6XZ+W4=
+
+Name: kotlin/collections/MapAccessorsKt.kotlin_metadata
+SHA1-Digest: AAeSw8m59PvK6bit2sJGyc/hJlI=
+
+Name: kotlin/internal/RequireKotlinVersionKind.kotlin_metadata
+SHA1-Digest: 7Rm9U9Eb226wlMXJIzFabOjlU1o=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: kOF2VzVE6Z/WMHMU96aVNFLvUgk=
+
+Name: res/layout/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: uyqiPamuqx7IJER2HX6NtzPRhwo=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: nYzKjtaGpOvi9ntxJ4mZ852y0nI=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_normal_
+ background.9.png
+SHA1-Digest: YniPYgF3vuNYEnLTR+zsZnt3BAU=
+
+Name: res/drawable/abc_ratingbar_indicator_material.xml
+SHA1-Digest: VobNUcTOj2Omf6ZvgnxDw6W0JRo=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: k2FhN6sjfE6Vf2vHkeQqYXKKIVw=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA1-Digest: RRFdx7Vin9FyiuR7l1ymGb5/HSY=
+
+Name: kotlin/LateinitKt.kotlin_metadata
+SHA1-Digest: WzcXTKOyqZEzQbuDyI8IDkUe7gI=
+
+Name: kotlin/sequences/DropSequence.kotlin_metadata
+SHA1-Digest: ulD+ULkPTz1ggE8pAWfjeZcXBGo=
+
+Name: META-INF/androidx.loader_loader.version
+SHA1-Digest: TbDlvpg++ycbvKZlifqI5Y5JpVQ=
+
+Name: kotlin/NoWhenBranchMatchedException.kotlin_metadata
+SHA1-Digest: Mwg7yB2NPV5HIOttP0fwFjBYV8A=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.
+ png
+SHA1-Digest: uGGXYD0R674pGHhGU4nfmbKHDAw=
+
+Name: res/drawable/abc_list_selector_holo_dark.xml
+SHA1-Digest: 59ikzepCZmbBI/yhYJOfOd4WZzc=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: ycXiJ7g1XDwZNYF8OiLagssfXOA=
+
+Name: META-INF/androidx.viewpager_viewpager.version
+SHA1-Digest: Z6PEVwMu6dlOivFDm82mN1PA+/g=
+
+Name: res/animator/mtrl_btn_unelevated_state_list_anim.xml
+SHA1-Digest: C/PjBCe2oTSB957ecf2OMzb2JOo=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: 7EcOfBvuzL3CgvHqFSF/PzLjcQc=
+
+Name: res/layout-v26/abc_screen_toolbar.xml
+SHA1-Digest: R9E6ZM6Bu5O2/dtHCMgWOEORIEQ=
+
+Name: res/anim/abc_tooltip_exit.xml
+SHA1-Digest: QgrC+ZnObi/5rUNdYIqXe7Z7Ouo=
+
+Name: res/layout/notification_template_big_media_custom.xml
+SHA1-Digest: /PDXwJuEw3V4iu2wp6eForpeCAM=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: +hxtgSGCnF5TH+4LvSwYRLnVzDw=
+
+Name: res/drawable/abc_ratingbar_small_material.xml
+SHA1-Digest: h+noALz93Rzzgn1i0cY7bu/I1ww=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png
+SHA1-Digest: Fn9hoN8NVPqsAyN/H4QnXfMFpHM=
+
+Name: META-INF/androidx.cardview_cardview.version
+SHA1-Digest: 5cRY2CqSCgH34xYdDfmWIOX0uBo=
+
+Name: res/drawable/abc_spinner_textfield_background_material.xml
+SHA1-Digest: gIsjAb8jPXgEe7twU7Nt0QospyY=
+
+Name: res/color/mtrl_btn_text_color_selector.xml
+SHA1-Digest: SAG18qIhEvfEmmFRe+1U19/LZAU=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: cscb/YddnRJH+eO933p/bDE1ATw=
+
+Name: res/drawable/abc_dialog_material_background.xml
+SHA1-Digest: ieB2BBQCdabDtpXO7f9MxwhahZA=
+
+Name: kotlin/comparisons/ReverseOrderComparator.kotlin_metadata
+SHA1-Digest: yQi0EgV7LZ6gtZx0GSpzf4068r4=
+
+Name: firebase-measurement-connector-impl.properties
+SHA1-Digest: UY+XXhZWkyq2b+Y4FBgtD7hrCSo=
+
+Name: META-INF/androidx.coordinatorlayout_coordinatorlayout.version
+SHA1-Digest: ERHZEzpSAkP4u0Q4r4kuzOm6fRQ=
+
+Name: kotlin/collections/IteratorsKt.kotlin_metadata
+SHA1-Digest: irB0NJyNjBrc7J1u/dYUm4rH0CE=
+
+Name: kotlin/internal/RequireKotlin.kotlin_metadata
+SHA1-Digest: 5qGehLE1fcrDkjgW9zp2Q3Hy3FA=
+
+Name: res/drawable/common_google_signin_btn_text_disabled.xml
+SHA1-Digest: j/fYPX00snoZymMxE+y2onQdWt8=
+
+Name: res/color/mtrl_fab_ripple_color.xml
+SHA1-Digest: xp9BGl3po8r4GXwoqDS5lvQFp8U=
+
+Name: res/color/common_google_signin_btn_tint.xml
+SHA1-Digest: /BS7iGgQdMB19Q9MM2defDYWYQc=
+
+Name: res/drawable/com_facebook_button_login_silver_background.xml
+SHA1-Digest: FZbCD/aJsNXzIipn7RC1LJ/4CxY=
+
+Name: res/layout/notification_media_cancel_action.xml
+SHA1-Digest: aPp+slbVt8qwjVE+unkKqm130QQ=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA1-Digest: tompQ5fqn/GjMp+K0B5UxQpIzZ0=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: KbJZpj+o96P2gtTO31k7P6GAXh8=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: Xz+MivpxY8EE80k/3+HmO4p3UVI=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal_b
+ ackground.9.png
+SHA1-Digest: RlShMjuwo8l3JJVyqz7MKkajKgk=
+
+Name: res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: DIxTSPsKDxste2S41ZRfGfyFQx0=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: l5P17R7tfjGW/U6cw97ToLROGKg=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: oerGViyuy+FP/2WN311LQ3u0O88=
+
+Name: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: nmJdfiNISdfmbhXzZPqmMVghsi8=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: VfwUUXX6IwrW930TYyG8Zmx5yM0=
+
+Name: kotlin/jvm/JvmStatic.kotlin_metadata
+SHA1-Digest: 8jIwHdFBnhD8dmBhTLPFde/ds/4=
+
+Name: kotlin/text/MatchGroup.kotlin_metadata
+SHA1-Digest: OGRGS7xZh3GTKkyXitemFMUbh8o=
+
+Name: assets/crashlytics-build.properties
+SHA1-Digest: 7Ogi6AuKJlZN4xEqWxvQjjQOlZ8=
+
+Name: res/drawable/design_fab_background.xml
+SHA1-Digest: OvJlvCUPu9oB1yEwPiaaaOWqCTU=
+
+Name: res/layout/design_layout_tab_icon.xml
+SHA1-Digest: xKiF0bX87DjP7L999zQ6O7lMESs=
+
+Name: res/anim-v21/design_bottom_sheet_slide_out.xml
+SHA1-Digest: TvvnhGZE/++MZXfhzOBxGzMP0uk=
+
+Name: res/drawable/com_facebook_button_login_background.xml
+SHA1-Digest: eIZnT7FjmfoDbIVazD69LDw8DWc=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_light.
+ png
+SHA1-Digest: CCTHQHzH0Njfh0QthWkHI91UGvQ=
+
+Name: res/layout/abc_screen_content_include.xml
+SHA1-Digest: 09tRTBh6FTk+sIs7EGbIZ+tGinU=
+
+Name: res/drawable/ic_mtrl_chip_checked_black.xml
+SHA1-Digest: jysRwLIRVh3J+wfugAa1fvqyJhU=
+
+Name: res/drawable/touchpad.png
+SHA1-Digest: X6Msjythl3jbVrfvc2Z3hAxj/f4=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: tLTtgWwmC52vFV8WmsQe/d9txW4=
+
+Name: res/layout/abc_alert_dialog_title_material.xml
+SHA1-Digest: KKbbDf6Hu7oV4dj+/UZ44jj7eUg=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_round.png
+SHA1-Digest: FLlQU9p/JWwivDvQqRFfp15D7g8=
+
+Name: kotlin/Experimental.kotlin_metadata
+SHA1-Digest: ANcEJzpX72+cE9YczYZJFdDKJXE=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: fezVxa8Z79AMhE7DWj2Dvk2oKQ4=
+
+Name: res/color-v23/abc_tint_switch_track.xml
+SHA1-Digest: claJY/VaaqcspV89J3G4h79TdBI=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.pn
+ g
+SHA1-Digest: 88vK3WwdFxbhwWhDXfywniWE/kQ=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA1-Digest: t/eV8etfajN6fd0w2DDK6z4tUVM=
+
+Name: res/drawable/ic_launcher_background.png
+SHA1-Digest: aCUXu1Vc+EKpJX6bzKR6hNa0lOk=
+
+Name: res/animator/mtrl_chip_state_list_anim.xml
+SHA1-Digest: AYb4BGt7yO6j/W/+/CeG3Xcg700=
+
+Name: res/layout/select_dialog_singlechoice_material.xml
+SHA1-Digest: 6M6E4VRwz7KU5g0O2La0PqHU3Xg=
+
+Name: res/layout/com_facebook_login_fragment.xml
+SHA1-Digest: UPL5O/I3nnwaYaftQdSdzUTtIGo=
+
+Name: res/layout/design_navigation_item_separator.xml
+SHA1-Digest: bEJ0ivgDEJETs/N0eAMAJ683xOg=
+
+Name: META-INF/kotlin-stdlib-common-coroutines.kotlin_module
+SHA1-Digest: fFl/IQ6AKMp+cb6SnVS/lCusNKs=
+
+Name: kotlin/coroutines/experimental/CoroutineContext.kotlin_metadata
+SHA1-Digest: XW0BcxG4Ki4hchDNxQZ3VKBSH28=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_normal
+ _background.9.png
+SHA1-Digest: xnjtRtem/os2/uVqO/PKxfxvRnw=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_square.p
+ ng
+SHA1-Digest: LtfyTba+U4rcypKfkwfQTj3VdwA=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal
+ _background.9.png
+SHA1-Digest: tCmYHLZssSuzu3H5P9mJ2veTcS0=
+
+Name: kotlin/collections/RingBuffer.kotlin_metadata
+SHA1-Digest: kTGkTPMCG78/XWBqL0t8VWrPffg=
+
+Name: res/color/mtrl_chip_ripple_color.xml
+SHA1-Digest: loXVUi2rRxmCSeECgzE5XK/tIOE=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_normal_
+ background.9.png
+SHA1-Digest: P36Qs8DEf95M3ZwnSyue2PIt5g8=
+
+Name: kotlin/sequences/IndexingSequence.kotlin_metadata
+SHA1-Digest: HtHMnXhgCswiz6qtL9/4IMlzhxc=
+
+Name: res/drawable/com_facebook_favicon_blue.xml
+SHA1-Digest: Y8WvN1TFEG3pSdbhXYBxb/TMtCs=
+
+Name: kotlin/jvm/Strictfp.kotlin_metadata
+SHA1-Digest: Gg8OASHNyeQDj2VLpdFdDfjYzyQ=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: WWeCz1VpFVwQ378BwOFriTLP1x8=
+
+Name: kotlin/Triple.kotlin_metadata
+SHA1-Digest: FN8MTp87jkS5k6nDT5XVjRpr9KE=
+
+Name: play-services-basement.properties
+SHA1-Digest: bndwQBWq+tBPuRjsXwwJG3a1yg4=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: WU5vooQHpmNM48JhVRcSt9GE2hI=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: 0+aW+QviDY7ahOOnzt9c8+FG+nU=
+
+Name: play-services-stats.properties
+SHA1-Digest: 6FGeX6v3IFI5YqJ4tkISxM5eXGQ=
+
+Name: res/drawable/abc_btn_default_mtrl_shape.xml
+SHA1-Digest: FUKzT91sWWAgI74KNOBxtdV4fx4=
+
+Name: kotlin/internal/LowPriorityInOverloadResolution.kotlin_metadata
+SHA1-Digest: Ce5cpHxXmbtTN4zS1PcsHP6+YIc=
+
+Name: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: CQvULSGSMpUytbHmUzTXhh/gh7U=
+
+Name: res/color-v23/abc_tint_btn_checkable.xml
+SHA1-Digest: DoiqWBKiloL+F2192qspsJ6CjqI=
+
+Name: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: bazEYewUnilv0P6pckaiMrtQjTA=
+
+Name: res/drawable-xxhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: bZVaPbF99VQB9CNrWQJQ62XrMic=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: MFuyinLtmi1RdC2RyqwegRw0r9Y=
+
+Name: res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: YD/qWKFVov/qORgT6zFmVuExB/c=
+
+Name: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: ZJ/oYlTIErS2TxMFPSw7UGRmRS0=
+
+Name: res/layout/notification_template_big_media_narrow.xml
+SHA1-Digest: 2LuBuxGjR0TaWFKx43xeVezCo3I=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: ttFXB4Sm06Eli9QgMfH/LRdX340=
+
+Name: res/drawable/abc_seekbar_tick_mark_material.xml
+SHA1-Digest: DG60JJ3pKOk2HK90ag4iHHjCJTU=
+
+Name: kotlin/collections/MutableCollectionsKt.kotlin_metadata
+SHA1-Digest: edDZvMgm/4O20ltqlquoEO4AnJc=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: c5f+iD+5NWV0zWxwzUyh+V+QpkY=
+
